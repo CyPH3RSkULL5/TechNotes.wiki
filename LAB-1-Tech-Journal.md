@@ -82,4 +82,24 @@ Open terminal
 * Type `ping -c 1 champlain.edu`
 Wait for response
 
+***
+
+### **Example of Basic Commands**
+
+![comamdnsd](https://user-images.githubusercontent.com/36571775/92544337-a84ed980-f21b-11ea-9b13-7e07f93a37c3.png)
+
+
+***
+
+**Difficulties and solutions in the lab**
+
+Changing Hostname of computer is just the pc name
+
+* Just change the name of the computer
+
+Be on the correct user when changing users permissions
+
+* Double check the user
+
+Typo in first page of instructions
 
