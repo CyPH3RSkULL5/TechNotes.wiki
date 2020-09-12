@@ -60,3 +60,11 @@ right click folder --> Wew --> User --> Fill out wizard
 _When I did the lab I could find where to put the -adm. Make sure to put it in the user logon name or else it will error when you try and make your normal account_
 
 * Once the user is created add it to the **Domain Admins** group
+
+## Joining a Computer to the Domain
+
+Open wks01
+1. Open Control Panel
+2. System and Security
+3. System
+4. System properties --> change domain and workgroup --> check domain --> use your -adm creds made and login
