@@ -68,3 +68,5 @@ Open wks01
 2. System and Security
 3. System
 4. System properties --> change domain and workgroup --> check domain --> use your -adm creds made and login
+
+## General Issues Occured In Labs
