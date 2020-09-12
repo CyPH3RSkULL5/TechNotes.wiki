@@ -69,4 +69,5 @@ Open wks01
 3. System
 4. System properties --> change domain and workgroup --> check domain --> use your -adm creds made and login
 
-## General Issues Occured In Labs
+## General Issues Occurred In Labs
+During this lab I encountered a couple issues. The biggest one occurred when creating my forward and reverse lookup table for the fw01. Turns out if stuff doesnt show up you just have to click the refresh button. Later on when I created my user creds I forgot the -adm so i couldn't make my basic user. it goes in the namespace section. Other than those two issues not many other issues other than understanding terms and learning the software everything else went smoothly.
