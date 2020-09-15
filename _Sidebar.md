@@ -3,7 +3,7 @@
     * [Lab 01 Tech Journal](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/LAB-1-Tech-Journal)
     * [Lab 02 Tech Journal](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/LAB-2-Tech-Journal)
       * [Deeper Look at DNS](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/Deeper-Look-at-DNS)
-    * [Lab 03 Tech Journal]()
+    * [Lab 03 Tech Journal](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/LAB-3-Tech-Journal)
   * [FOR240]
   * [COR290]
 
