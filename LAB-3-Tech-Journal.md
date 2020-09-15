@@ -9,7 +9,9 @@ Use this command to look at the network interfaces
 
 ## The ens192 network adapter needs to be configured
 
-**DO ONE OR THE OTHER OR ELSE EVERYTHING BREAKS**
+```diff
+- DO ONE OR THE OTHER OR ELSE EVERYTHING BREAKS
+```
 
 `cd /etc/sysconfig/network-scripts`
 
@@ -20,11 +22,44 @@ Use this command to look at the network interfaces
 Alternative method
 `nmtui`
 
-use to configure network card and change hostname
+Use to configure network card and change hostname
 
 ***
 
-`sys`
+Make sure you restart the networking service after the settings are updated
 
+`systemctl restart network`
+
+***
+
+## Adding a user
+
+`useradd "Name"`
+
+`passwd "Name"`
+
+### Add the user to the admin role
+
+`usermod -aG wheel "Name"`
+
+***
+## SSH from wks01
+
+We can actually remote into the dhcp machine from the windows machines by using ssh
+
+Powershell
+
+`ssh noah@dhcp01-noah`
+
+***
+# Additional Linux Commands
+
+`pwd` - prints the working directory
+
+`whoami` - prints the hostname of the machine
+
+`history | head -n 10` - prints the last 10 successful commands executed
+
+`history -c` - will clear the .bash_history 
 
 
