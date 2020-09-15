@@ -9,7 +9,10 @@ Use this command to look at the network interfaces
 
 ## The ens192 network adapter needs to be configured
 
-**DO ONE OR THE OTHER OR ELSE EVERYTHING BREAKS**
+<div class=" text-red mb-2">
+  **DO ONE OR THE OTHER OR ELSE EVERYTHING BREAKS**
+</div>
+
 
 `cd /etc/sysconfig/network-scripts`
 
