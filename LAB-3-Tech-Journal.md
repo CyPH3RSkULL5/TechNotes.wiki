@@ -11,6 +11,7 @@ Use this command to look at the network interfaces
 
 ```diff
 - DO ONE OR THE OTHER OR ELSE EVERYTHING BREAKS
+- the script will overwrite anything done by the wizard
 ```
 
 `cd /etc/sysconfig/network-scripts`
