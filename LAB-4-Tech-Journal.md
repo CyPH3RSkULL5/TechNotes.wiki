@@ -56,6 +56,9 @@ Use the command `ipconfig /release` to get rid of current dhcp and use `ipconfig
 # 3 Additional DHCP Packets / Items
 
 1. DHCP Negative Acknowledgement Message
+This is the message that is sent when a DHCP server recieves a request for an IP  that is invalid according to the scope. It sends a DHCP Nak Message to the client
+
+![lab4](https://user-images.githubusercontent.com/36571775/93924259-7db45480-fce2-11ea-9ced-7d1731dd6680.png)
 
 2. DHCP Decline
 
