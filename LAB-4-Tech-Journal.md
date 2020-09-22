@@ -61,7 +61,15 @@ This is the message that is sent when a DHCP server recieves a request for an IP
 ![lab4](https://user-images.githubusercontent.com/36571775/93924259-7db45480-fce2-11ea-9ced-7d1731dd6680.png)
 
 2. DHCP Decline
+This packet is sent when the DHCP client determines the offered configuration parameters are different or invalid. The packet is sends a decline message to the server.
+
+![labdhcpdecline](https://user-images.githubusercontent.com/36571775/93926645-c8839b80-fce5-11ea-9a03-c558ce636ce7.png)
 
 3. DHCP Release
+This packet is sent from the client to the server to release the IP address and cancel any time remaining on the lease.
+![labdhcprelease](https://user-images.githubusercontent.com/36571775/93929170-76dd1000-fce9-11ea-8104-6fc10fdcb417.png)
 
 4. DHCP Inform
+If a client address has obtained IP address manually then the client uses a DHCP inform to obtain other local config parameters such as the domain name. 
+![lab4dhcpinform](https://user-images.githubusercontent.com/36571775/93931408-beb16680-fcec-11ea-9f06-28e26c3dfaec.png)
+
