@@ -53,4 +53,12 @@ on DHCP01 use the command `sudo cat /var/log/messages | grep wks01-noah`
 
 Use the command `ipconfig /release` to get rid of current dhcp and use `ipconfig /renew` to acquire a new dhcp
 
-# 
+# 3 Additional DHCP Packets / Items
+
+1. DHCP Negative Acknowledgement Message
+
+2. DHCP Decline
+
+3. DHCP Release
+
+4. DHCP Inform
