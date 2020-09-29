@@ -6,6 +6,7 @@
     * [Lab 03 Tech Journal](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/LAB-3-Tech-Journal)
     * [Lab 04 Tech Journal](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/LAB-4-Tech-Journal)
       * [Securing SSH](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/Lab-4.1-Securing-SSH)
+      * [Linux File Permissions](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/LAB-4.2-File-Permissions-Assignment)
   * [FOR240]
   * [COR290]
 
