@@ -31,10 +31,9 @@ Setting up the File System machine (FS01-yourname)
 
 **Installing RSAT to manage Active Directory (Remote Server Administration Tools Feature)
 
+![addserver](https://user-images.githubusercontent.com/36571775/95923273-21919d00-0d83-11eb-8d62-eadbce379008.png)
 
-[Put picture here]
-
-[ADD A SERVER pic]
+![Featurepic](https://user-images.githubusercontent.com/36571775/95923298-30784f80-0d83-11eb-8bdf-9684254c31fa.png)
 
 Use this command to open the firewall on the file server
 
@@ -61,7 +60,7 @@ Use this command to open the firewall on the file server
 
 New Drive Properties Settings
 
-[put picture]
+![New Drive properties](https://user-images.githubusercontent.com/36571775/95923306-379f5d80-0d83-11eb-8bb6-8f0e2b2ee996.png)
 
 Action: Create
 Location: [\\networkshare\name]
