@@ -36,8 +36,49 @@ Setting up the File System machine (FS01-yourname)
 
 [ADD A SERVER pic]
 
+Use this command to open the firewall on the file server
 
-Connect to server from ad02 using RSAT and add the File Services Role.
+`netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes`
+
+## Creating a New Share
+
+1. Choose the SMB Quick Share option.
+2. Choose the fs01 server, and leave the Select by volume options alone.
+3. Name the Share (this will be the name of the folder)
+4. Assign the Sales User Group Created eaeerlier with full control and remove "everyone access to Share"
 
 
+***
 
+## "Group Policy Rule for Mapping a Network Drive"
+
+1. Open Group Policy Management
+2. Navigate to the SYS255 Folder
+3. Create new GPO in this domain, and Link it here.
+4. Name it
+5. Edit the GPO and navigate to User configuration -> Preferences -> Windows Settings -> Drive Maps
+6. Now right click, new, mapped drive.
+
+New Drive Properties Settings
+
+[put picture]
+
+Action: Create
+Location: [\\networkshare\name]
+Reconnect: Checked
+Label As: This is what the drive will be named when on each computer
+Drive Letter: Any
+
+### Common Tab
+Run in Logged-on user's security context (user policy option) : Enabled
+Item Level Targeting : Enabled
+
+### Targeting
+1. Create a New Item
+2. Security Group
+3. User In Group
+4. Click Ellipses and type Sales Users
+
+**Make sure that the in security filtering it has authenticated users and Sales users**
+
+Use `gpupdate` and `gpresult /r` to double check everything is applied and for errors
