@@ -64,8 +64,11 @@ New Drive Properties Settings
 
 Action: Create
 Location: [\\networkshare\name]
+
 Reconnect: Checked
+
 Label As: This is what the drive will be named when on each computer
+
 Drive Letter: Any
 
 ### Common Tab
