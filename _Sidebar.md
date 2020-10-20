@@ -8,5 +8,8 @@
       * [Securing SSH](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/Lab-4.1-Securing-SSH)
       * [Linux File Permissions](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/LAB-4.2-File-Permissions-Assignment)
     * [Lab 05 Tech Journal](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/LAB-5-Tech-Journal)
+    * [Lab 06 Tech Journal](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/LAB-6-Tech-Journal)
+    * [Lab 07 Tech Journal](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/LAB-7-Tech-Journal)
+      * [Linux Domain Join](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/Linux-Domain-Join)
 
 
