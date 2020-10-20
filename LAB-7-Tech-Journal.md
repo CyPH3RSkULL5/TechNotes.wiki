@@ -10,7 +10,7 @@ Use the `nmtui` to setup networking on the centos7 system
 - create a named sudo user
 - Default root password for web01 is Ch@mpl@1n!20
 
-## Disable root ssh login
+## [Disable root ssh login](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/Lab-4.1-Securing-SSH)
 
 **Make sure you are in sshd not ssh**
 
@@ -24,7 +24,7 @@ Use the `nmtui` to setup networking on the centos7 system
 2. Enable the service on start, and start the service: `systemctl enable httpd`
 
 ### Configuring Firewall Settings
-1. Follow firewall settings from Lab 4 but make the httpd service permanent
+1. Follow firewall settings from [Lab 4](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/LAB-4-Tech-Journal) but make the httpd service permanent
 2. Add this command as well to allow the ports through also: `firewall-cmd --permanent --add-port=80/tcp`
 3. Then list your firewall settings with `firewall-cmd --list-all` to check config
 
