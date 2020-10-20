@@ -30,7 +30,7 @@ Use the `nmtui` to setup networking on the centos7 system
 
 ### Editing the static apache page
 
-[static apache page]
+![Static apache](https://user-images.githubusercontent.com/36571775/96621017-1a641500-12d6-11eb-95ec-c0117fee85e8.png)
 
 cd to /var/www/html/ and create a file called index.html: `vi index.html`
 
@@ -42,12 +42,14 @@ basic html header
 
 `</header>`
 
+![HEaderResult](https://user-images.githubusercontent.com/36571775/96620894-002a3700-12d6-11eb-99a8-895d5665aafe.png)
+
 ### Installing PHP
 `Yum install php`
 
 create another file in the html directory `vi index.php`
 
-[php code]
+![phpscriptresult](https://user-images.githubusercontent.com/36571775/96620994-120bda00-12d6-11eb-93a0-55b18d958c75.png)
 
 ### Next Follow the Domain Join Journal To join the Linux computer to the domain
 
