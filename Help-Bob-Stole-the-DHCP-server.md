@@ -13,6 +13,7 @@ Step by Step Guide:
 The first step is to open server manager.
 
 In the top right click Manager --> then Add Roles and features
+
 ![addroles](https://user-images.githubusercontent.com/36571775/96617711-edadfe80-12d1-11eb-98f4-f2b97e3bab4c.png)
 
 ***
@@ -60,6 +61,7 @@ Let it finish its thing and if is successful, delightfully click on “Close“.
 ## Step 4. Configuring DHCP
 
 Go back to Server Manager, click on **“Tools”** and choose **“DHCP“.** This will open DHCP Configuration Window as shown below.
+
 ![dhcp tool window](https://user-images.githubusercontent.com/36571775/96617803-13d39e80-12d2-11eb-934a-fd514d68a2e7.png)
 
 On the left pane of the window, click the drop-down as shown above and right-click **“IPv4”** then choose **“New Scope“**. 
@@ -79,7 +81,9 @@ A new scope wizard window will pop-up as shown below. Click **“Next“**
 
 # Configure DHCP Client on Windows
 1. On your client Machine navigate to the internet protocol version 4 properties set to as shown
+
 ![ipv4 config](https://user-images.githubusercontent.com/36571775/96617857-25b54180-12d2-11eb-9a66-4d25a45f0909.png)
+
 2. In command prompt type `ipconfig /renew` to ask for a new DHCP address
 
 
