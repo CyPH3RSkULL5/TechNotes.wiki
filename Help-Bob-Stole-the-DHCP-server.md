@@ -1,4 +1,5 @@
 ![LEGOGUY](https://user-images.githubusercontent.com/36571775/96617890-32399a00-12d2-11eb-9c5d-bcfee407652e.png)
+
 In this lab we had to setup a new DHCP server cause the insider threat, Bob, broke our old DCHP server.
 
 # How To setup a Windows Based DHCP server
