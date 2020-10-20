@@ -49,7 +49,9 @@ create another file in the html directory `vi index.php`
 
 [php code]
 
+### Next Follow the Domain Join Journal To join the Linux computer to the domain
 
+[Linux Domain Join Journal](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/Linux-Domain-Join)
 
 
 
