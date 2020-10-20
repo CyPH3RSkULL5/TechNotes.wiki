@@ -1,4 +1,4 @@
-[PUT LEGO MEME HERE]
+![LEGOGUY](https://user-images.githubusercontent.com/36571775/96617890-32399a00-12d2-11eb-9c5d-bcfee407652e.png)
 In this lab we had to setup a new DHCP server cause the insider threat, Bob, broke our old DCHP server.
 
 # How To setup a Windows Based DHCP server
@@ -12,7 +12,7 @@ Step by Step Guide:
 The first step is to open server manager.
 
 In the top right click Manager --> then Add Roles and features
-[add roles pic]
+![addroles](https://user-images.githubusercontent.com/36571775/96617711-edadfe80-12d1-11eb-98f4-f2b97e3bab4c.png)
 
 ***
 
@@ -30,7 +30,7 @@ In the top right click Manager --> then Add Roles and features
 
 DHCP should now appear on the left side of the screen
 
-[insert dchp pic]
+![dhcp on side](https://user-images.githubusercontent.com/36571775/96617780-07e7dc80-12d2-11eb-8e05-a359302fc3c6.png)
 
 Click the yellow triangle in the top right and activate the dhcp service
 
@@ -59,13 +59,15 @@ Let it finish its thing and if is successful, delightfully click on “Close“.
 ## Step 4. Configuring DHCP
 
 Go back to Server Manager, click on **“Tools”** and choose **“DHCP“.** This will open DHCP Configuration Window as shown below.
-[tools pic]
+![dhcp tool window](https://user-images.githubusercontent.com/36571775/96617803-13d39e80-12d2-11eb-934a-fd514d68a2e7.png)
 
 On the left pane of the window, click the drop-down as shown above and right-click **“IPv4”** then choose **“New Scope“**. 
 
-[new scope pic]
+![new scope](https://user-images.githubusercontent.com/36571775/96617823-1c2bd980-12d2-11eb-838c-ca6a2a77bd25.png)
 
 A new scope wizard window will pop-up as shown below. Click **“Next“**
+
+***
 
 ### New Scope Wizard
 1. Put in a name and Description of this new scope and hit **“Next“**
@@ -76,7 +78,7 @@ A new scope wizard window will pop-up as shown below. Click **“Next“**
 
 # Configure DHCP Client on Windows
 1. On your client Machine navigate to the internet protocol version 4 properties set to as shown
-[ipv4 properties]
+![ipv4 config](https://user-images.githubusercontent.com/36571775/96617857-25b54180-12d2-11eb-9a66-4d25a45f0909.png)
 2. In command prompt type `ipconfig /renew` to ask for a new DHCP address
 
 
