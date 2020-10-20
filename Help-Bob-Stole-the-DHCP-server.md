@@ -54,6 +54,8 @@ Click the yellow triangle in the top right and activate the dhcp service
 
 Let it finish its thing and if is successful, delightfully click on “Close“.
 
+***
+
 ## Step 4. Configuring DHCP
 
 Go back to Server Manager, click on **“Tools”** and choose **“DHCP“.** This will open DHCP Configuration Window as shown below.
@@ -70,4 +72,13 @@ A new scope wizard window will pop-up as shown below. Click **“Next“**
 2. Input your start and And IPs, Length and Subnet Mask than hit **“Next“**
 3. Lease duration is the time DHCP Server will give a specific computer or client an IP before changing it or giving it another one when it logs-in again. Set yours and hit **“Next“**.
 4. Input the Default Gateway, put in the Default Gateway that the clients will be assigned during lease time. Type it in and click **“Add”** beside it. After that, hit **“Next”**
+5. Progress through the rest of the menu then click Activate Scope
+
+# Configure DHCP Client on Windows
+1. On your client Machine navigate to the internet protocol version 4 properties set to as shown
+[ipv4 properties]
+2. In command prompt type `ipconfig /renew` to ask for a new DHCP address
+
+
+
 
