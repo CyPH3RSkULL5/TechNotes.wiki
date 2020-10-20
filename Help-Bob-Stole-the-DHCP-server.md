@@ -5,12 +5,16 @@ In this lab we had to setup a new DHCP server cause the insider threat, Bob, bro
 
 Step by Step Guide:
 
+***
+
 ## Step 1. Server Manager add Roles and Features
 
 The first step is to open server manager.
 
 In the top right click Manager --> then Add Roles and features
 [add roles pic]
+
+***
 
 ## Step 2. Wizard Config
 
@@ -20,13 +24,50 @@ In the top right click Manager --> then Add Roles and features
 4. Add Features: DHCP Server
 5. Confirm Instillation selections and click **install**
 
-## Post Deployment Config
+***
+
+## Step 3. Post Deployment Config
 
 DHCP should now appear on the left side of the screen
 
 [insert dchp pic]
 
+Click the yellow triangle in the top right and activate the dhcp service
 
+- A new window with the title **“All Server Task Details and Notifications”** will come up. 
 
+- Below it, you will see **“Post-deployment Configuration”** line. 
 
+- Click on “**Complete DHCP Configuration”** at the end of that line as shown below. 
+
+- An installation wizard will come up. Click “Next“
+
+### How to choose your settings:
+
+**On this page of the Wizard, you are presented with three options. **
+
+- You can proceed with the Administrator’s credentials, an alternate user’s credentials and also AD Authorization. 
+
+- If your server is standalone and is not in any Active Directory Domain, then choose “Skip AD authorization” radio. 
+
+- If it is then you will use the credentials as recorded in your AD. After you make the decision that befits your environment, click “Commit“. 
+
+Let it finish its thing and if is successful, delightfully click on “Close“.
+
+## Step 4. Configuring DHCP
+
+Go back to Server Manager, click on **“Tools”** and choose **“DHCP“.** This will open DHCP Configuration Window as shown below.
+[tools pic]
+
+On the left pane of the window, click the drop-down as shown above and right-click **“IPv4”** then choose **“New Scope“**. 
+
+[new scope pic]
+
+A new scope wizard window will pop-up as shown below. Click **“Next“**
+
+### New Scope Wizard
+1. Put in a name and Description of this new scope and hit **“Next“**
+2. Input your start and And IPs, Length and Subnet Mask than hit **“Next“**
+3. Lease duration is the time DHCP Server will give a specific computer or client an IP before changing it or giving it another one when it logs-in again. Set yours and hit **“Next“**.
+4. Input the Default Gateway, put in the Default Gateway that the clients will be assigned during lease time. Type it in and click **“Add”** beside it. After that, hit **“Next”**
 
