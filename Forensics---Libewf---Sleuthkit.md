@@ -15,6 +15,7 @@ The ewf-tools suite (libewf) is used on Linux to work with EWF files.
 ### EWF Verify
 Use ewfverify to verify data stored in the EWF format (Expert Witness
 Compression Format).
+`ewfverify [E01 File]`
 [input picture here]
 
 ### EWF Info
