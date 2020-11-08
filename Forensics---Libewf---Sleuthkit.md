@@ -1,5 +1,7 @@
 #  Libewf + Sleuthkit
 
+The setup for this requires the VHD from windows to use the MBR partition table format
+
 ## Installing programs
 
 sudo apt install ewf-tools
@@ -32,3 +34,5 @@ Use ewfmount to mount an Expert Witness Compression Format (EWF) image file
 **you wont have access to the mountPointFolder**
 
 You can do `sudo ls -al [mountPointFolder]` to view the contents
+
+There should be a file called **ewf1**. This file is the raw dd image of the disk stored within the E01 file. This file can be mounted and accessed. 
