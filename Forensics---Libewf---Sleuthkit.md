@@ -45,3 +45,10 @@ There should be a file called **ewf1**. This file is the raw dd image of the dis
 4. Do a fdisk -l on the E01 to see the paritions and calculate the offset for step 5
 5. mount the ewf1 file to a mountpoint to access the files
 6. 
+
+# Mounting multiple partitions from one image
+Mounting full Drive instead of partition
+sudo losetup -f -P -r $DD_Image
+losetup -l  # Find the loopback with the drive.
+sudo mount -r /dev/$LoopBack $MountPoint Mounts the partition in ro. $LoopBack should be the loopback + p then partition number
+sudo mount -r /dev/loop0p1 /tmp/test/
