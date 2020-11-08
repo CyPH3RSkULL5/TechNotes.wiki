@@ -37,3 +37,11 @@ Use ewfmount to mount an Expert Witness Compression Format (EWF) image file
 You can do `sudo ls -al [mountPointFolder]` to view the contents
 
 There should be a file called **ewf1**. This file is the raw dd image of the disk stored within the E01 file. This file can be mounted and accessed. 
+
+## Instructions
+1. Verify the EO1 file
+2. Mount the E01 File
+3. Check the mount succeed with ls. You should see a ewf1 file
+4. Do a fdisk -l on the E01 to see the paritions and calculate the offset for step 5
+5. mount the ewf1 file to a mountpoint to access the files
+6. 
