@@ -2,7 +2,7 @@
 
 ## Edit the SSH config
 
-`vim /etc/ssh/sshd_config`
+`sudo vim /etc/ssh/sshd_config`
 
 use `/` to filter and search
 
