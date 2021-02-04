@@ -13,4 +13,4 @@
       * [Linux Domain Join](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/Linux-Domain-Join)
       * [Windows DHCP Server](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/Help-Bob-Stole-the-DHCP-server)
  * [SysAdmin 2]
-  * [LAB 00 - Routing and Windows]()
+  * [LAB 00 - Routing and Windows](https://github.com/CyPH3RSkULL5/TechNotes/wiki/Lab-00---Routing-and-Windows)
