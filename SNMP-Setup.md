@@ -41,9 +41,18 @@ edit the config and put this:
 
 <img width="238" alt="chrome_bdI39wadnj" src="https://user-images.githubusercontent.com/36571775/107311602-9daf9f00-6a5c-11eb-8d73-85b5c4acb41e.png">
 
-
 Test with this command from nmon01
 `snmpwalk -Os -c SYS265 -v2c web01-noah system`
+
+***
+
+To clear a file in vim use these commands:
+
+`ESC`
+`GG`
+`dG`
+
+***
 
 ## Install the service on AD
 
