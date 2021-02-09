@@ -15,7 +15,8 @@ For this lab we have a linux system called nmon01. (A centOS7)
 1. Navigate to the IP of your firewall (10.0.5.2)
 2. Click the services tab at the top and click SNMP
 3. Check these boxes
-[picture here]
+<img width="315" alt="chrome_0COY3duVLl" src="https://user-images.githubusercontent.com/36571775/107311472-680ab600-6a5c-11eb-8cd0-32e490617a52.png">
+
 4. Click the Circle arrow in the corner
 
 ### Configure nmon01
