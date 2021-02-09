@@ -1,5 +1,3 @@
-# SNMP Setup
-
 This lab shows how to setup and configure SNMP on a firewall, web server, and active directory.
 For this lab we have a linux system called nmon01. (A centOS7)
 
