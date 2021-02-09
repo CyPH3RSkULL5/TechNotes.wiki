@@ -39,7 +39,8 @@ sudo yum install net-snmp-utils net-snmp
 
 edit the config and put this:
 
-[picture]
+<img width="238" alt="chrome_bdI39wadnj" src="https://user-images.githubusercontent.com/36571775/107311602-9daf9f00-6a5c-11eb-8d73-85b5c4acb41e.png">
+
 
 Test with this command from nmon01
 `snmpwalk -Os -c SYS265 -v2c web01-noah system`
@@ -68,7 +69,7 @@ Go into properties and under the security tab
 
 Add your nmon the the bottom panel and the community to the top. As seen here:
 
-[picture]
+<img width="312" alt="chrome_oon1dgoJrN" src="https://user-images.githubusercontent.com/36571775/107311713-d2bbf180-6a5c-11eb-86d8-972a9b3ef846.png">
 
 * make sure to restart to the SNMP service on the machine
 
