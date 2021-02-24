@@ -6,9 +6,13 @@
 
 <img width="139" alt="chrome_qf7tINpmOp" src="https://user-images.githubusercontent.com/36571775/109075514-3d109b00-76c7-11eb-9570-928fc8bb5416.png">
 
-Go to launch instance and pick the version image you want
+Go to launch instance
 
 <img width="286" alt="chrome_l5lJm04WtI" src="https://user-images.githubusercontent.com/36571775/109075508-3b46d780-76c7-11eb-80a8-f0caa1ae90a8.png">
+
+pick the version image you want
+
+<img width="270" alt="chrome_aElVsviwo6" src="https://user-images.githubusercontent.com/36571775/109075501-397d1400-76c7-11eb-9d39-02e7e5442269.png">
 
 Go through the setup manually. 
 
@@ -16,7 +20,7 @@ Go through the setup manually.
 
 You will eventually be directed to a page like this
 
-<img width="270" alt="chrome_aElVsviwo6" src="https://user-images.githubusercontent.com/36571775/109075501-397d1400-76c7-11eb-9d39-02e7e5442269.png">
+
 
 <img width="646" alt="chrome_VN9ox2suAC" src="https://user-images.githubusercontent.com/36571775/109075496-37b35080-76c7-11eb-81be-257b51f6794d.png">
 
