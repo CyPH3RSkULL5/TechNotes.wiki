@@ -1,21 +1,23 @@
 # Login to Amazon AWS From the link you receive in you email
 
-[shreenshot]
-
+<img width="292" alt="chrome_f0hUYgymYn" src="https://user-images.githubusercontent.com/36571775/109075519-3eda5e80-76c7-11eb-8653-f5c132e761d4.png">
 # Setup EC2 Instance
 
-[srecasd]
+<img width="139" alt="chrome_qf7tINpmOp" src="https://user-images.githubusercontent.com/36571775/109075514-3d109b00-76c7-11eb-9570-928fc8bb5416.png">
 
 Go to launch instance and pick the version image you want
 
-[screen]
+<img width="286" alt="chrome_l5lJm04WtI" src="https://user-images.githubusercontent.com/36571775/109075508-3b46d780-76c7-11eb-80a8-f0caa1ae90a8.png">
+
 Go through the setup manually. 
 
 * You will need to download you ssh key if you download a linux system. Save this or else you wont be able to get back in.
 
 You will eventually be directed to a page like this
 
-[screen]
+<img width="270" alt="chrome_aElVsviwo6" src="https://user-images.githubusercontent.com/36571775/109075501-397d1400-76c7-11eb-9d39-02e7e5442269.png">
+
+<img width="646" alt="chrome_VN9ox2suAC" src="https://user-images.githubusercontent.com/36571775/109075496-37b35080-76c7-11eb-81be-257b51f6794d.png">
 
 You need to change the permissions on the .pem file. You can either put it on a Linux machine and chmod 600 it or right click on windows, security, and change the privileges of the file.
 
