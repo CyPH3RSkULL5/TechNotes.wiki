@@ -19,10 +19,12 @@
 ## Using Mattermost
 In Mattermost you can create a user and join different work spaces. This is done when you first create your account or get invited to a workspace by a person. 
 
-[screeny]
+<img width="176" alt="chrome_l8jt9wjOqc" src="https://user-images.githubusercontent.com/36571775/109758223-3e573180-7bb9-11eb-846d-aaed852d9717.png">
 
 within the interface admins can create public and private channels that all and only some people can see.
 
-[screeny]
+<img width="152" alt="chrome_nbIVHU5k4D" src="https://user-images.githubusercontent.com/36571775/109758224-3eefc800-7bb9-11eb-8c4b-4acafa944a3f.png">
 
 In addtion to channels, Mattermost also has direct messaging features.
+
+<img width="153" alt="chrome_8634NFcXVT" src="https://user-images.githubusercontent.com/36571775/109758225-3eefc800-7bb9-11eb-95c3-8b5633812b5d.png">
