@@ -16,7 +16,13 @@
 7. Almost done. one of the last steps is to chmod the volumes folder as the config.json file cannot be created without the correct permissions. Without this you will recive a bad gateway request. `chmod -R 777 volumes/`
 8.Lastly we need to start the docker container `docker-compose up -d`
 
-## Using Matter Most
-In Mattermost you can create a user and join different work spaces. This is done when you first create your account or get invited to a workspace by a person. within
+## Using Mattermost
+In Mattermost you can create a user and join different work spaces. This is done when you first create your account or get invited to a workspace by a person. 
 
 [screeny]
+
+within the interface admins can create public and private channels that all and only some people can see.
+
+[screeny]
+
+In addtion to channels, Mattermost also has direct messaging features.
