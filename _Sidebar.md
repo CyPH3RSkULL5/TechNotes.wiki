@@ -6,7 +6,9 @@
 </summary>
 <ul>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-1-Environment-Setup">Environment Setup</a></li>
+<ol>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-2-AD---DNS">ADDS and DNS Setup</a></li>
+<ol>
 <li><a href="https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/Deeper-Look-at-DNS">How DNS Works</a></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-3-Tech-Journal">Linux Configuration</a></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-4-Tech-Journal">Installing and DHCP Setup</a></li>
