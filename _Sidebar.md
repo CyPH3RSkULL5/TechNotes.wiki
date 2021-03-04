@@ -36,7 +36,7 @@
 </details>
 <details>
 <summary>
-<a href="https://github.com/Chromosom3/TechNotes/wiki/Introduction-to-Digital-Forensic-Analysis">Introduction to Digital Forensic Analysis</a>
+<a href="">Introduction to Digital Forensic Analysis</a>
 </summary>
 <ul>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Forensics-Libewf-and-Sleuthkit">Libwf + Sleuthkit</a></li>
