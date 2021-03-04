@@ -3,6 +3,14 @@
 - Configure your static IP address
 - Update your hostname
 
+### Network config using netplan
+To configure netplan, save configuration files under /etc/netplan/ with a .yaml extension (e.g. /etc/netplan/config.yaml), then run sudo netplan apply. This command parses and applies the configuration to the system. 
+
+Your config should look like this with the necessary modifications
+
+<img width="619" alt="chrome_d5uEW6Ht58" src="https://user-images.githubusercontent.com/36571775/109910601-7f614b80-7c76-11eb-89ad-5602e0d3cb0d.png">
+
+
 ## First Install Docker
 
 Docker is an application that simplifies the process of managing application processes in containers. Containers let you run your applications in resource-isolated processes. They’re similar to virtual machines, but containers are more portable, more resource-friendly, and more dependent on the host operating system.
