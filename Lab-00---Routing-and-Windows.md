@@ -2,7 +2,7 @@
 
 This Lab is similar to previous labs follow instructions from previous notes until new changes occur.
 
-[Firewall Setup and WKS01 Configuration](https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-1-Tech-Journal)
+[Firewall Setup and WKS01 Configuration](https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-1-Environment-Setup)
 
 * If you encounter a firewall issue of not being able to connect make sure that you did not skip the upstream gateway on the WAN.
 
