@@ -52,4 +52,43 @@ By default, the docker command can only be run the root user or by a user in the
 4. If you need to add a user to the docker group that you’re not logged in as, declare that username explicitly using:
 `sudo usermod -aG docker username`
 
-###
+### Test Docker
+Lets now do a quick test to make sure everything is installed and working correctly
+
+`docker run hello-world`
+
+<img width="448" alt="chrome_S2mPKZ9di6" src="https://user-images.githubusercontent.com/36571775/109908377-2abbd180-7c72-11eb-805f-bc0b7d68bd3e.png">
+
+## Install Docker Compose
+
+
+
+To get the docker version use command: `docker-compose --version`
+
+## Docker Arch Linux Container
+
+The following command will download the 1.27.4 release and save the executable file at /usr/local/bin/docker-compose, which will make this software globally accessible as docker-compose:
+
+`sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+
+Next, set the correct permissions so that the docker-compose command is executable:
+
+sudo chmod +x /usr/local/bin/docker-compose
+
+## Docker Web Application
+
+1. docker run -d -P training/webapp python app.py
+
+### Docker Networking
+
+`docker-compose ps`
+
+## Dockerized Wordpress
+
+Resource: https://docs.docker.com/compose/wordpress/
+
+1. Create a directory for wordpress `mkdir my_wordpress`
+2. Create the docker-compose.yml file
+3. use yml config from source
+4. build the project `docker-compose up -d`
+5. navigate to the ip address of your machine or use hostname if dns is setup.
