@@ -1,6 +1,6 @@
  * [Home](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki)
   * [SysAdmin1]()
-    * [Lab 01 Firewall and Windows 10 Config](https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-1-Environment-Setup)
+    * [Lab 01 Environment Setup](https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-1-Environment-Setup)
     * [Lab 02 Tech Journal](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/LAB-2-Tech-Journal)
       * [Deeper Look at DNS](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/Deeper-Look-at-DNS)
     * [Lab 03 Tech Journal](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/LAB-3-Tech-Journal)
