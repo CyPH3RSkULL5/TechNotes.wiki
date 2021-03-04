@@ -15,36 +15,3 @@
  * [SysAdmin 2]
   * [LAB 00 - Routing and Windows](https://github.com/CyPH3RSkULL5/TechNotes/wiki/Lab-00---Routing-and-Windows)
   * [Project 1 - Matter Most + Docker](https://github.com/CyPH3RSkULL5/TechNotes/wiki/Setting-Up-Matter-Most-on-Docker-Compose)
-
-
-# Menu
-[Home](https://github.com/CyPH3RSkULL5/SysAdmin1/wiki)
-<details>
-<summary>
-<a href="https://github.com/Chromosom3/TechNotes/wiki/Sysadmin-&-Net-Services-I">Sysadmin & Net Services I</a>
-</summary>
-<ul>
-<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Environment-Setup-(SYS-255)">Environment Setup</a></li>
-<li><a href="https://github.com/Chromosom3/TechNotes/wiki/ADDS-and-DNS-Setup-(SYS-255)">ADDS and DNS Setup</a></li>
-Server Administration Tools (RSAT)</a></li>
-<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Windows-DHCP-Server-(SYS-255)">Windows DHCP Server</a></li>
-
-</ul>
-</details>
-<details>
-<summary>
-<a href="https://github.com/Chromosom3/TechNotes/wiki/Sysadmin-&-Net-Services-II">Sysadmin & Net Services II</a>
-</summary>
-<ul>
-<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Environment-Setup-(SYS-265)">Environment Setup</a></li>
-</ul>
-</details>
-<details>
-<a href="https://github.com/Chromosom3/TechNotes/wiki/Introduction-to-Digital-Forensic-Analysis">Introduction to Digital Forensic Analysis</a>
-</summary>
-<ul>
-<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Disks-&-Volumes-in-Linux-(FOR-240)">Disks & Volumes in Linux</a></li>
-<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Imaging-with-Linux-(FOR-240)">Imaging with Linux</a></li>
-<li><a href="https://github.com/Chromosom3/TechNotes/wiki/Rebuilding-RAID-(FOR-240)">Rebuilding RAID</a></li>
-</ul>
-</details>
