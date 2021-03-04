@@ -8,17 +8,18 @@
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-1-Environment-Setup">Environment Setup</a></li>
 <ul>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-2-AD---DNS">ADDS and DNS Setup</a></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-5-Tech-Journal">Group Policy and ADDS</a></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-4-Tech-Journal">Installing and DHCP Setup</a></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Help-Bob-Stole-the-DHCP-server">Windows DHCP Server</a></li>
 </ul>
 <li><a href="https://github.com/CyPH3RSkULL5/SysAdmin1/wiki/Deeper-Look-at-DNS">How DNS Works</a></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-3-Tech-Journal">Linux Configuration</a></li>
-<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-4-Tech-Journal">Installing and DHCP Setup</a></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Lab-4.1-Securing-SSH">Securing SSH</a></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-4.2-File-Permissions-Assignment">File-Permissions</a></li>
-<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-5-Tech-Journal">Group Policy and ADDS</a></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-6-Tech-Journal">Server Core + Remote Admin</a></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-7-Tech-Journal">Apache Web Server Setup</a></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Linux-Domain-Join">Linux Domain Join</a></li>
-<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Help-Bob-Stole-the-DHCP-server">Windows DHCP Server</a></li>
+
 </ul>
 </details>
 <details>
