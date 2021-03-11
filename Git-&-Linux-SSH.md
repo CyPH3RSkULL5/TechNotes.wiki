@@ -100,6 +100,10 @@ OpenSSH only allows a maximum of five keys to be tried authomatically. If you ha
 
 ### Creating a SSH Key config
 
+<img width="400" alt="chrome_xOMUmFfWZe" src="https://user-images.githubusercontent.com/36571775/110726363-3fa2e280-81e7-11eb-9bba-ae9c1f0d63de.png">
+
+Set each value relative to your specifications
+
 
 ## Scripting in Linux
 To create a file either use nano or touch or > to create a file with the .sh extension. We also have to change the permissions on the file to allow execute. This will allow us to run the script. 
