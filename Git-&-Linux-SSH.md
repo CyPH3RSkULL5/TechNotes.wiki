@@ -88,6 +88,26 @@ It further ensures that the key files have appropriate permissions. Generally, t
 
 `ssh -i ~/.ssh/mykey user@host`
 
+## The authorized_key
+
+The authorized key is a file that contains the public key of the client but stored on the server / destination. If you used SCP or Github we need to copy the .pub file to the authorized_key. 
+
+`~/.ssh/youkey.pub >> ~/.ssh/authorized_keys`
+
+**Check to make sure it worked**
+
+`cat ~/ssh/authorized_keys`
+
+Lastly make sure you change the permissions of the server / destination .ssh and .ssh/contents directory and children.
+
+### Edit sshd_config
+
+Finally lets go through and turn off password by ssh.
+
+go to the file: `vim /etc/ssh/sshd_config`
+
+if you are using vim press / and search for PasswordAuthentication yes. Uncomment this and turn it to no.
+
 ### Troubleshooting SSH Issues
 
 The server might not be configured to accept public key authentication. Make sure /etc/ssh/sshd_config on the server contains PubkeyAuthentication yes. Remember to restart the sshd process on the server.
@@ -103,7 +123,6 @@ OpenSSH only allows a maximum of five keys to be tried authomatically. If you ha
 <img width="400" alt="chrome_xOMUmFfWZe" src="https://user-images.githubusercontent.com/36571775/110726363-3fa2e280-81e7-11eb-9bba-ae9c1f0d63de.png">
 
 Set each value relative to your specifications
-
 
 ## Scripting in Linux
 To create a file either use nano or touch or > to create a file with the .sh extension. We also have to change the permissions on the file to allow execute. This will allow us to run the script. 
