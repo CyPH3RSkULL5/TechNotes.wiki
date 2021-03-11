@@ -32,7 +32,6 @@ Git pull allows us to pull any new files down from our repo that we do not curre
 
 `git pull` - pulls the any new files down.
 
-
 ***
 
 ## Hardening SSH
@@ -40,7 +39,67 @@ Git pull allows us to pull any new files down from our repo that we do not curre
 ### Creating SSH keys
 To create a key use the command: `ssh-keygen -t rsa -C "comment for key"`
 
-This will generate a public/private rsa key pair. There are two ways to go about these keys, we can either name them and give them a password, or we can just press enter twice and leave them blank. If you do name your file make sure they both get put in the correct directory. For this lab we are going to leave the password blank. In reality you would want to put a password for security. After running this command we get two files. Our public 
+This will generate a public/private rsa key pair. There are two ways to go about these keys, we can either name them and give them a password, or we can just press enter twice and leave them blank. If you do name your file make sure they both get put in the correct directory. For this lab we are going to leave the password blank. In reality you would want to put a password for security. After running this command we get two files. Our public key and our private key. 
+
+On the Client system (the system you want to connect from) make sure you place both the keys in the directory: `/home/$theClientUser/.ssh`
+
+### Permissions
+
+There are two permissions we have to set. The ssh folder and all its children.
+
+The ssh should have `chmod 700 ~/.ssh/`
+
+The children of ssh should have: `chmod 600 ~/.ssh/*`
+
+## Transferring the public key
+
+There are a couple ways we can get our public key onto our destination or server machine.
+
+### Github Copy
+1. The first way is by using github. We can put the public key in our repo from earlier, push the file, pull the update, and copy the file to the appropriate directory.
+
+### SCP Copy 
+2. We can use scp. This is secure copy and it allows files to be copied to, from, or between different hosts. It uses ssh for data transfer and provides the same authentication and same level of security as ssh.
+
+**Copy To**
+
+`scp foobar.txt your_username@remotehost.edu:/some/remote/directory`
+
+**Copy From**
+
+`scp your_username@remotehost.edu:foobar.txt /some/local/directory` - Copy the file "foobar.txt" from a remote host to the local host
+
+
+### SSH Copy ID
+
+3. This command will copy our file to the directory and make our files for us. It is not perfect and can encounter many errors. Attempt the first two first manually. 
+
+ssh-copy-id uses the SSH protocol to connect to the target host and upload the SSH user key. The command edits the authorized_keys file on the server. It creates the .ssh directory if it doesn't exist. It creates the authorized keys file if it doesn't exist. Effectively, ssh key copied to server.
+
+It also checks if the key already exists on the server. Unless the -f option is given, each key is only added to the authorized keys file once.
+
+It further ensures that the key files have appropriate permissions. Generally, the user's home directory or any file or directory containing keys files should not be writable by anyone else. Otherwise someone else could add new authorized keys for the user and gain access. Private key files should not be readable by anyone else.
+
+**Send over the key **
+
+`ssh-copy-id -i ~/.ssh/mykey user@host`
+
+**SSH and test the key that was sent over**
+
+`ssh -i ~/.ssh/mykey user@host`
+
+### Troubleshooting SSH Issues
+
+The server might not be configured to accept public key authentication. Make sure /etc/ssh/sshd_config on the server contains PubkeyAuthentication yes. Remember to restart the sshd process on the server.
+
+Make sure the client allows public key authentication. Check that /etc/ssh/config includes PubkeyAuthentication yes.
+
+**This is often times the culprit**
+
+OpenSSH only allows a maximum of five keys to be tried authomatically. If you have more keys, you must specify which key to use using the -i option to ssh. If this is the issue and you don't want to use the -i create a config file that will be used as a priority
+
+### Creating a SSH Key config
+
 
 ## Scripting in Linux
 To create a file either use nano or touch or > to create a file with the .sh extension. We also have to change the permissions on the file to allow execute. This will allow us to run the script. 
