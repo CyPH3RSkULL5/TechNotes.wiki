@@ -38,7 +38,9 @@ Git pull allows us to pull any new files down from our repo that we do not curre
 ## Hardening SSH
 
 ### Creating SSH keys
+To create a key use the command: `ssh-keygen -t rsa -C "comment for key"`
 
+This will generate a public/private rsa key pair. There are two ways to go about these keys, we can either name them and give them a password, or we can just press enter twice and leave them blank. If you do name your file make sure they both get put in the correct directory. For this lab we are going to leave the password blank. In reality you would want to put a password for security. After running this command we get two files. Our public 
 
 ## Scripting in Linux
 To create a file either use nano or touch or > to create a file with the .sh extension. We also have to change the permissions on the file to allow execute. This will allow us to run the script. 
