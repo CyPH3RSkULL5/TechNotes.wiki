@@ -6,11 +6,15 @@ Linux: yum install git / apt-install git
 
 Windows: https://git-scm.com/download/win
 
+***
+
 ### Acquiring a Repository
 
 First on github.com create a repository under your account. After creation you should see a full link to the repo. We will use this to download the repo onto our machine
 
 On Linux / Windows Bash terminal: git clone https://Your repo link
+
+***
 
 ### Updating your Repo
 
@@ -43,6 +47,8 @@ This will generate a public/private rsa key pair. There are two ways to go about
 
 On the Client system (the system you want to connect from) make sure you place both the keys in the directory: `/home/$theClientUser/.ssh`
 
+***
+
 ### Permissions
 
 There are two permissions we have to set. The ssh folder and all its children.
@@ -70,6 +76,8 @@ There are a couple ways we can get our public key onto our destination or server
 `scp your_username@remotehost.edu:foobar.txt /some/local/directory` - Copy the file "foobar.txt" from a remote host to the local host
 
 
+***
+
 ### SSH Copy ID
 
 3. This command will copy our file to the directory and make our files for us. It is not perfect and can encounter many errors. Attempt the first two first manually. 
@@ -87,6 +95,8 @@ It further ensures that the key files have appropriate permissions. Generally, t
 **SSH and test the key that was sent over**
 
 `ssh -i ~/.ssh/mykey user@host`
+
+***
 
 ## The authorized_key
 
@@ -108,6 +118,10 @@ go to the file: `vim /etc/ssh/sshd_config`
 
 if you are using vim press / and search for PasswordAuthentication yes. Uncomment this and turn it to no.
 
+Make sure to restart the ssh and sshd services after!
+
+***
+
 ### Troubleshooting SSH Issues
 
 The server might not be configured to accept public key authentication. Make sure /etc/ssh/sshd_config on the server contains PubkeyAuthentication yes. Remember to restart the sshd process on the server.
@@ -123,6 +137,8 @@ OpenSSH only allows a maximum of five keys to be tried authomatically. If you ha
 <img width="400" alt="chrome_xOMUmFfWZe" src="https://user-images.githubusercontent.com/36571775/110726363-3fa2e280-81e7-11eb-9bba-ae9c1f0d63de.png">
 
 Set each value relative to your specifications
+
+***
 
 ## Scripting in Linux
 To create a file either use nano or touch or > to create a file with the .sh extension. We also have to change the permissions on the file to allow execute. This will allow us to run the script. 
