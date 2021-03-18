@@ -7,9 +7,9 @@ Check the version by using command `ansible --version`
 
 Create a config file in the /etc/sudoers directly, it is far easier to script the addition of a file to /etc/sudoers.d.  The following line allows the deployer sudo user to elevate without a password.
 
-Generate a RSA keypair [Tutorial]()
+Generate a RSA keypair [Tutorial](https://github.com/CyPH3RSkULL5/TechNotes/wiki/Git-&-Linux-SSH)
 
-Use SSH-Copy-ID [Tutorial]()
+Use SSH-Copy-ID [Tutorial](https://github.com/CyPH3RSkULL5/TechNotes/wiki/Git-&-Linux-SSH)
 
 ## Setup Ansible
 
@@ -23,13 +23,13 @@ download the WebMin package `ansible galaxy install semuadmin.webmin -p roles/`
 
 Create the yml playbook for webmin. Use the following config
 
-[picture of config]
+<img width="400" alt="chrome_v5oMu8cYk0" src="https://user-images.githubusercontent.com/36571775/111679408-9fa51480-87f7-11eb-81b6-ac26867a425d.png">
 
 run the playbook `ansible-playbook -i inventory.txt roles/webmin.yml`
 
 ## YOU NEED TO RELOAD THE FIREWALLS ON THE MACHINES FOR THE HTTP SITE TO LOAD
 
-on the installed hosts go to `http://hotname:10000`
+on the installed hosts go to `http://hostname:10000`
 
 ## OpenSSH on Mgmt01
 
@@ -59,7 +59,7 @@ ssh windowsAccount@domain.local@ip||fdqn
 
 ### add more tags and configs to inventory.txt
 
-[pic]
+
 
 ansible windows -i inventory.txt -m win_ping -u user@domain.local --ask-pass
 
@@ -78,7 +78,7 @@ run the playbook again and errors should subside
 
 create the windows_software.yml
 
-[pic]
+<img width="400" alt="chrome_hvKytBQBpl" src="https://user-images.githubusercontent.com/36571775/111678748-ffe78680-87f6-11eb-903b-ec218b1f8c70.png">
 
 `ansible-playbook -i inventory.txt roles/windows_software.yml -u user@domain.local --ask-pass`
 
