@@ -37,6 +37,7 @@
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Setting-Up-Matter-Most-on-Docker-Compose">Mattermost on Docker<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/How-To-Use-Amazon-EC2">Amazon EC2<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Git-&-Linux-SSH">Git & Linux SSH<a/></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Automation-with-Ansible">Automation with Ansible<a/></li>
 </ul>
 </details>
 <details>
