@@ -69,9 +69,11 @@ Got to https://machinehostname:9090
 
 ***
 
-Joining Centos8 to Domain
+### Joining Centos8 to Domain
 
-Joining to the domain was very similar to a past lab so here is the link: [Past Documentation on Joining to domain](https://github.com/CyPH3RSkULL5/TechNotes/wiki/Linux-Domain-Join)
+Joining to the domain was very similar to a past lab so here is the link: 
+
+[Past Documentation on Joining to domain](https://github.com/CyPH3RSkULL5/TechNotes/wiki/Linux-Domain-Join)
 
 ## Adding other computers to the monitor
 
