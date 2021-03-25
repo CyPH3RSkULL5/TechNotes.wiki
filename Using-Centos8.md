@@ -1,7 +1,24 @@
-Setup
-If you are using a CentOS8 Machine it will have some new and different features from CentOS7. For this lab we will use a different tool to configure the network, setup a web based management console. 
-Nmcli
-https://www.cisco.com/c/en/us/td/docs/net_mgmt/prime/network_registrar/9-1/installation/guide/Install_Guide/Install_Guide_9_1_appendix_01110.pdf
+## Intro
+
+If you are using a CentOS8 Machine it will have some new and different features from CentOS7. For this lab we will use a different tool to configure the network, setup a web based management console, join our machine to our domain for domain login, and setup web based management for all our linux machines.
+
+***
+
+## Pre-Req - Network Configuration
+
+First we want to secure ssh to our box. This can be done by editing your SSH config file and turning off root login. See the link for an example:
+
+[Securing SSH](https://github.com/CyPH3RSkULL5/TechNotes/wiki/Lab-4.1-Securing-SSH)
+
+***
+
+## Changing your IP address with nmcli
+
+There are a variety of [nmcli commands](https://www.tecmint.com/nmcli-configure-network-connection/) that can be used to edit your network adapters settings. For the purposes of this lab we need to change our IP address. To do this we need to:
+
+1. Turn off the adapter: `nmcli con down <network adapter>`
+2. Change the IP: `nmcli con mod <connection> ip4 <new-ip-address>`
+3. Turn on the Adapter: `nmcli con up <network adapter>`
 
 Cockpit Web Console - CentOs
 https://www.tecmint.com/install-cockpit-web-console-in-centos-8/
