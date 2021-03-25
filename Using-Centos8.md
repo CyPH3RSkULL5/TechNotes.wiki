@@ -1,5 +1,5 @@
 Setup
-
+If you are using a CentOS8 Machine it will have some new and different features from CentOS7. For this lab we will use a different tool to configure the network, setup a web based management console. 
 Nmcli
 https://www.cisco.com/c/en/us/td/docs/net_mgmt/prime/network_registrar/9-1/installation/guide/Install_Guide/Install_Guide_9_1_appendix_01110.pdf
 
