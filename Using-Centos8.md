@@ -85,3 +85,4 @@ First we install the dashboard component to our cockpit
 
 As long as your machines you want to monitor have cockpit installed you should be able to add them by going to dashboard, click the plus button, either put in your IP or FQDN and login to an account.
 
+[[Video] (https://drive.google.com/file/d/1vz8J-3OvHFebUI7S91Zk2pYEz4UzHKKD/view?t=7)
