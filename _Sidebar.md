@@ -48,7 +48,4 @@
 <ul>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Forensics-Libewf-and-Sleuthkit">Libwf + Sleuthkit</a></li>
 </ul>
-<summary>
-<a href="">Network Design</a>
-</summary>
 </details>
