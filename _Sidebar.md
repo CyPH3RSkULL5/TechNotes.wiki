@@ -52,5 +52,8 @@
 <details>
 <summary>
 <a href="">Network Design</a>
+<ul>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Subnet-Design">Subnet Design<a/></li>
+</ul>
 </summary>
 </details>
