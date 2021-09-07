@@ -3,6 +3,7 @@
 EX: 236.153.42.225/22
 
 x.x.00101010.x
+
 x.x.001010|10.x
 
 Net ID
@@ -40,5 +41,7 @@ Host ID
 ### Configure interfaces in "ranges"
 
 `(config)ip routing (turns on routing on multilayer switches)`
+
 `(config)interface vlan 100 (brings you into vlan interface config mode)`
+
 `(config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)`
