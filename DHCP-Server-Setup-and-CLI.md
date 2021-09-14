@@ -23,6 +23,6 @@ You need to enter the interface config for each vlan first then set the helper
 
 `ip helper-address [DHCP Server IP]`
 
+### Issues
 
-
-# Issues
+none currently. To be updated :)
