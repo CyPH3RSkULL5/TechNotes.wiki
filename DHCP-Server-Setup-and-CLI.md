@@ -9,6 +9,8 @@ To create your dhcp pool make sure you input all your correct subnet information
 ServerPool is the default pool and can't be removed. This can be used for management.
 
 
+***
+
 ### Assigning IP Helper Addresses
 
 **DHCP requests are broadcasts and cannot cross a router without help**
@@ -22,6 +24,8 @@ You need to enter the interface config for each vlan first then set the helper
 `config, interface vlan x`
 
 `ip helper-address [DHCP Server IP]`
+
+***
 
 ### Issues
 
