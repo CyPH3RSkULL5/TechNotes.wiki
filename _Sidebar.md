@@ -52,9 +52,9 @@
 <details>
 <summary>
 <a href="">Network Design</a>
+</summary>
 <ul>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Subnet-Design">Subnet Design<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/DHCP-Server-Setup-and-CLI">DHCP Setup and CLI<a/></li>
 </ul>
-</summary>
 </details>
