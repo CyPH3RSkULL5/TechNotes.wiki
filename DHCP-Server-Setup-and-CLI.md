@@ -28,7 +28,7 @@ To get DHCP broadcats from your user VLAN you need to let the router know where 
 
 This is done with:
 
-You need to enter the interface config for each vlan first then set the helper
+You need to enter the interface config for **each vlan** first then set the helper
 
 `config, interface vlan x`
 
