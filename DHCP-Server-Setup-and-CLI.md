@@ -1,13 +1,22 @@
-### Setting up a DHCP pool
+### Setting up DHCP
 
 To create your dhcp pool make sure you input all your correct subnet information from the table you made before you created your network. Enable DHCP and add all your subnets.
 
 ***
 
-### Working with serverPool
+### How to create DHCP Pools
 
-ServerPool is the default pool and can't be removed. This can be used for management.
+With the interface, go to services->DHCP
 
+Then add your information for each range from your network maps.
+
+**Make sure you hit add pool when you create a new range**
+
+***
+
+### Server Pool
+
+This is the default pool dhcp will pull from if enabled. It also can't be removed so using it for management or setup is nice.
 
 ***
 
@@ -27,6 +36,19 @@ You need to enter the interface config for each vlan first then set the helper
 
 ***
 
+### Notes on Using Packet Tracer
+
+- Use Simulation mode and pining to trouble shoot
+- Inspecting individual packets in simulation mode can sometimes tell you why you might have issues
+
+***
+
 ### Issues
 
-none currently. To be updated :)
+Sometimes weird errors occur. Saving configs and resetting network can fix sometimes.
+
+-ex. STP packet made DHCP packet drop. Solution was to restart the router.
+
+If some of your computers are not getting dhcp address start with cabling, then vlans, then trunk cables, then ip helper for each vlan.
+
+-ex. in one lab I had a different vlan number on the switches and router.
