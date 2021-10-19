@@ -17,6 +17,36 @@ Common wild card masks:
 
 `show ip ospf database`
 
-Potential Errors:
+## OSPF Authentication
+
+OSPF authentication is pretty cool. To get started make sure you have OSPF running on your environment using the steps above.
+
+1. You have to setup the key on each interface
+
+`interface [name]`
+
+`ip ospf message-digest-key 1 md5 MYPASS`
+
+2. Next you have to enable authentication on each interface as well. There are two ways of doing this.
+
+- on the interface directly
+
+`R1(config-if)# ip ospf authentication message-digest`
+
+- or on the overall router
+
+`R1(config)#router ospf 1`
+
+`R1(config-router)#area 0 authentication message-digest`
+
+# Verification
+
+To Verify use two different commands
+
+`# show ip ospf interface [name]`
+
+`# show ip ospf database`
+
+## Potential Errors:
 
 Make sure all your subnet masks are correct or else the wrong IPs will be forwarded.
