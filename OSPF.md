@@ -13,6 +13,10 @@ Common wild card masks:
 
 /30 = 0.0.0.3
 
+## Checking your Database
+
+`show ip ospf database`
+
 Potential Errors:
 
 Make sure all your subnet masks are correct or else the wrong IPs will be forwarded.
