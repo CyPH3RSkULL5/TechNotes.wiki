@@ -3,7 +3,7 @@
 In order to configure OSPF on all the routers, go to the CLI
 
 1. Create OSPF instance `router ospf instance_number`  1 is the most common 
-2. You need to tell the router to advertize itself to directly connected networks
+2. You need to tell the router to advertise itself to directly connected networks
 
 `#(config-router) network network_address wildcard_mask area 0`
 
