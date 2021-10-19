@@ -47,7 +47,7 @@ To Verify use two different commands
 
 `# show ip ospf database`
 
-[https://networklessons.com/ospf/how-to-configure-ospf-md5-authentication](More Help)
+[More Help](https://networklessons.com/ospf/how-to-configure-ospf-md5-authentication)
 
 ## Potential Errors:
 
