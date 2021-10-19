@@ -2,6 +2,8 @@
 
 To create your dhcp pool make sure you input all your correct subnet information from the table you made before you created your network. Enable DHCP and add all your subnets.
 
+[CLI only](http://gyancs.in/how-to-configure-dhcp-in-cisco-router-using-packet-tracer/)
+
 ***
 
 ### How to create DHCP Pools
