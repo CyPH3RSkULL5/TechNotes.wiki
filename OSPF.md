@@ -39,6 +39,8 @@ OSPF authentication is pretty cool. To get started make sure you have OSPF runni
 
 `R1(config-router)#area 0 authentication message-digest`
 
+[More Help](https://networklessons.com/ospf/how-to-configure-ospf-md5-authentication)
+
 # Verification
 
 To Verify use two different commands
@@ -46,8 +48,6 @@ To Verify use two different commands
 `# show ip ospf interface [name]`
 
 `# show ip ospf database`
-
-[More Help](https://networklessons.com/ospf/how-to-configure-ospf-md5-authentication)
 
 ## Potential Errors:
 
