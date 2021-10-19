@@ -12,6 +12,7 @@ In order to configure OSPF on all the routers, go to the CLI
 Common wild card masks:
 
 /24 = 0.0.0.255
+
 /30 = 0.0.0.3
 
 Potential Errors:
