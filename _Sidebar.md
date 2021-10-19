@@ -58,6 +58,7 @@
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Subnet-Design">Subnet Design<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/DHCP-Server-Setup-and-CLI">DHCP Setup and CLI<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Static-NAT-and-NAT-PAT">NAT, PAT, Dynamic NAT<a/></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/OSPF">OSPF<a/></li>
 </ul>
 </details>
 
