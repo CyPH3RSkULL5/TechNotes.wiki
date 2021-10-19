@@ -47,6 +47,8 @@ To Verify use two different commands
 
 `# show ip ospf database`
 
+[https://networklessons.com/ospf/how-to-configure-ospf-md5-authentication](More Help)
+
 ## Potential Errors:
 
 Make sure all your subnet masks are correct or else the wrong IPs will be forwarded.
