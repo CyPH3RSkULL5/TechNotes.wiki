@@ -14,7 +14,7 @@ Host ID
 
 ***
 
-### Modes on Cisco Switch and Router
+### CLI Modes on Cisco Switch and Router
 
 **enable** : elevated user
 
@@ -35,6 +35,12 @@ Host ID
 ***
 
 ### Setting access and trunk ports on a switch
+
+`enter config mode`
+
+`interface [cable]`
+
+`switchport mode trunk`
 
 `Switchport trunk allowed <vlan or vlan range>`
 
