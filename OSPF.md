@@ -1,5 +1,3 @@
-### OSPF
-
 ## Configuring OSPF
 
 In order to configure OSPF on all the routers, go to the CLI
