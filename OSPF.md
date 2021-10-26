@@ -52,3 +52,5 @@ To Verify use two different commands
 ## Potential Errors:
 
 Make sure all your subnet masks are correct or else the wrong IPs will be forwarded.
+
+Make sure each side of the router has ospf enabled and routing.
