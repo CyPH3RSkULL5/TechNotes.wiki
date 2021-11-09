@@ -1,3 +1,7 @@
+# ACL Info
+
+Cisco ACLs are characterized by single or multiple permit/deny statements. The purpose is to filter inbound or outbound packets on a selected network interface. There are a variety of ACL types that are deployed based on requirements. Only two ACLs are permitted on a Cisco interface per protocol. That would include for instance a single IP ACL applied inbound and single IP ACL applied outbound.
+
 # Setting up ACLs
 
 ### Standard ACL
@@ -21,6 +25,8 @@ use ? to see what command should be put next
 **You have to reference this every time to edit the rules**
 
 ### Applying ACL's to Interfaces
+
+`if [interface]`
 
 `ip access-group [name] in/out`
 
