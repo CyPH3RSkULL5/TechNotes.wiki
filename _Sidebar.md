@@ -59,6 +59,8 @@
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/DHCP-Server-Setup-and-CLI">DHCP Setup and CLI<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Static-NAT-and-NAT-PAT">NAT, PAT, Dynamic NAT<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/OSPF">OSPF<a/></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Network-Design)---BGP">BGP<a/></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Network-Design)---ACL-Standard---Extended">ACL<a/></li>
 </ul>
 </details>
 
