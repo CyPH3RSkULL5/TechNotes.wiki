@@ -11,8 +11,8 @@ use ? to see what command should be put next
 
 ### Extended ACL
 
-access-list 100 deny ip host 192.168.1.1 host 192.168.3.1           
-access-list 100 permit ip any any  
+`access-list 100 deny ip host 192.168.1.1(souce) host 192.168.3.1 (Destination)`          
+`access-list 100 permit ip any any` (Allows anything else through the rule)
 
 ### Naming ACLs
 
@@ -20,8 +20,16 @@ access-list 100 permit ip any any
 
 **You have to reference this every time to edit the rules**
 
+### Applying ACL's to Interfaces
+
+`ip access-group [name] in/out`
+
 ***
 
 ## References
 
 [General ACL overview w/ Commands](https://community.cisco.com/t5/networking-documents/access-control-lists-acl-explained/ta-p/4182349)
+
+[Standard ACL Tutorial Video](https://www.youtube.com/watch?v=4PPUvRj2PvM&ab_channel=danscourses)
+
+[Extended ACL Tutorial Video](https://www.youtube.com/watch?v=epYxuBI0fK0&ab_channel=CBTNuggets)
