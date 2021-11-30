@@ -54,6 +54,18 @@ Host ID
 
 ***
 
+To configure multi layer switch interfaces
+
+Enable `ip routing`
+
+go into the interface
+
+`no switchport`
+
+`ip address [ip] [mask]`
+
+***
+
 Saving Configs
 
 in enable
