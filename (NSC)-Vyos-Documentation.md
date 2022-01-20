@@ -29,11 +29,21 @@ if your interfaces say they are configured with DCHP this needs to be removed un
 
 ***
 
-### Setting specific addresses to interfaces
+### Setting specific descriptions to interfaces
 
 ```
 configure
 set interfaces ethernet eth0 description SEC350-WAN
+commit
+save
+exit
+```
+
+### Setting specific _Addresses_ to interfaces
+
+```
+configure
+set interfaces ethernet ethX address IPADDRESS/MASK
 commit
 save
 exit
