@@ -28,3 +28,14 @@ Create a file under /etc/rsyslog.d/sec350.conf
 
 inside the file put `user.notice @172.16.50.5` //or the address you are connecting to
 
+***
+
+Step 5. Test the connectin
+
+from web01 (client) use the logger to send a mesage
+
+`logger -t test [Message]`
+
+to view on log01
+
+`sudo tail /var/log/messages`
