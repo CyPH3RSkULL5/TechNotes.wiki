@@ -24,3 +24,7 @@ run the netstat command to check for port 514 listening
 
 Step 4. rsyslog on the client
 
+Create a file under /etc/rsyslog.d/sec350.conf 
+
+inside the file put `user.notice @172.16.50.5` //or the address you are connecting to
+
