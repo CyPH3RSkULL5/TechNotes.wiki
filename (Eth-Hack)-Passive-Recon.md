@@ -30,4 +30,16 @@ Google dorking is one of the most powerful tools. If you can search with very sp
 
 I recommend taking notes as you find critical information especially on key pivot points. Often times many of these pivot points make great key word searches when google dorking.
 
-###
+### Shodan
+
+Shodan is a wonderful tool that can give some very revealing information of services, name servers, and more.
+
+### Tools - Notible mentions
+
+**Theharvester **- command line tool to query multiple search engines – also some DNS stuff
+
+**Metagoofil **- Kali utility that performs also does metadata analysis of publicly accessible files
+
+This tool can search sites for specific file types
+
+**Netcraft** is a useful tool that provides a lot of network and website information
