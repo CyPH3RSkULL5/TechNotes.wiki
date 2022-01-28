@@ -26,7 +26,7 @@ Google dorking is one of the most powerful tools. If you can search with very sp
 
 [Google Dorking Cheat Sheet](https://gist.github.com/sundowndev/283efaddbcf896ab405488330d1bbc06)
 
-[Google Hacking Cheet Sheet](https://www.exploit-db.com/google-hacking-database)
+[Google Hacking Cheat Sheet](https://www.exploit-db.com/google-hacking-database)
 
 I recommend taking notes as you find critical information especially on key pivot points. Often times many of these pivot points make great key word searches when google dorking.
 
@@ -34,11 +34,11 @@ I recommend taking notes as you find critical information especially on key pivo
 
 Shodan is a wonderful tool that can give some very revealing information of services, name servers, and more.
 
-### Tools - Notible mentions
+### Tools - Notable mentions
 
-**Theharvester ** - command line tool to query multiple search engines – also some DNS stuff
+**Theharvester** - command line tool to query multiple search engines – also some DNS stuff
 
-**Metagoofil ** - Kali utility that performs also does metadata analysis of publicly accessible files
+**Metagoofil** - Kali utility that performs also does metadata analysis of publicly accessible files
 
 This tool can search sites for specific file types
 
