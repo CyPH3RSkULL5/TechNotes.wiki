@@ -36,9 +36,9 @@ Shodan is a wonderful tool that can give some very revealing information of serv
 
 ### Tools - Notible mentions
 
-**Theharvester **- command line tool to query multiple search engines – also some DNS stuff
+**Theharvester ** - command line tool to query multiple search engines – also some DNS stuff
 
-**Metagoofil **- Kali utility that performs also does metadata analysis of publicly accessible files
+**Metagoofil ** - Kali utility that performs also does metadata analysis of publicly accessible files
 
 This tool can search sites for specific file types
 
