@@ -40,3 +40,7 @@ You can check if this is happening by using the command `cat /var/log/audit/audi
 on web01 make a change to the config file and add the following section `/etc/rsyslog.d/sec350.conf`
 
 add - `authpriv.* @[IP]`
+
+to test we need to make an authentication error. You can do this by m/essing up an ssh login.
+
+you can view the failed entry in the /var/log/remote-syslog/[computer with authentication issue]
