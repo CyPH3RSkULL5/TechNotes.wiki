@@ -43,3 +43,7 @@ Shodan is a wonderful tool that can give some very revealing information of serv
 This tool can search sites for specific file types
 
 **Netcraft** is a useful tool that provides a lot of network and website information
+
+### Reflections
+
+Passive Recon is very tedious and difficult to not switch to active recon. However, if you really focus and find specific pivot points you can cut out a lot of searching in later stages. After using pretty much all the tools listed in an assignment, they all have their own use cases. Metagoofill Shodan and Netcraft all provided the most information. I used more of my own OSINT tools though. This includes people searching (which shodan can do I think). In addition, the free web archive is a fantastic place to find insecure past sites. In our assignment we found an entire private directory.
