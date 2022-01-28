@@ -86,7 +86,7 @@
 
 <details>
 <summary>
-<a href="">Ethical Hacking + Pentesting</a>
+<a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Ethical-Hacking-Landing-Page">Ethical Hacking + Pentesting</a>
 </summary>
 <ul>
 <li><a href="Link">File<a/></li>
