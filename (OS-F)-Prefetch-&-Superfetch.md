@@ -41,6 +41,8 @@ Prefetch file contains:
 
 **EVEN IF PROGRAM HAS BEEN DELETED PREFETCH FILES WILL REMAIN**
 
+You cant differentiate which user has run the program since prefetch files are created at a system level.
+
 ### Disabling Prefetch
 
 Navigate to: `HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\PrefetchParameters` and enable the setting `EnablePrefetcher`
