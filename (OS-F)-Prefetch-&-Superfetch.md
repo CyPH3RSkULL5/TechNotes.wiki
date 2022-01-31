@@ -6,9 +6,8 @@ Quick Tool Download: [PECmd](https://f001.backblazeb2.com/file/EricZimmermanTool
 
 ### Basics
 
+**Purpose:** Used by windows to optimize boot and program startup.
+
 Location for all prefetch files `C:\Windows\Prefetch`
 
-Files will have `.pf` extension
-
-**Purpose:** sed by windows to optimize boot and program startup.
-
+Files will have `.pf` extension with the structure of `<ProgramName>.<ProgramExtension>-<Hash>.pf`
