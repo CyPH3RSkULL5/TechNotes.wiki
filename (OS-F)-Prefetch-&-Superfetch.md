@@ -1,13 +1,41 @@
-### Tools
+## Tools
 
 [Zimmerman Tools](https://ericzimmerman.github.io/#!index.md)
 
 Quick Tool Download: [PECmd](https://f001.backblazeb2.com/file/EricZimmermanTools/PECmd.zip) | [WinPrefetchView](http://www.nirsoft.net/utils/winprefetchview-x64.zip)
 
-### Basics
+***
+
+## Basics
 
 **Purpose:** Used by windows to optimize boot and program startup.
 
 Location for all prefetch files `C:\Windows\Prefetch`
 
 Files will have `.pf` extension with the structure of `<ProgramName>.<ProgramExtension>-<Hash>.pf`
+
+**Programs executed from different locations create additional prefetch files **
+
+***
+
+## Prefetch Details
+
+### File Signatures for different OS'
+
+| OS | File Signature |
+| :---        |    :----:   |
+| XP | `11 00 00 00` followed by ascii `SCCA` |
+| Vista/7 | `17 00 00 00` followed by ascii `SCCA` |
+| 8/8.1 | `1A 00 00 00` followed by ascii `SCCA` |
+| 10 | `MAM` (ascii) followed by `04` (hex)|
+
+### Forensics Significance
+
+Prefetch file contains:
+- File path for files/folders accessed during first 10 sec of application run
+- Number of times application was run
+- Last time application was run
+- Media information for volumes accessed
+- Volume serial number
+- Volume creation date
+
