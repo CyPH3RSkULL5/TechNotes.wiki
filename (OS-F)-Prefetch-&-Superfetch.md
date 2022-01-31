@@ -39,3 +39,16 @@ Prefetch file contains:
 - Volume serial number
 - Volume creation date
 
+**EVEN IF PROGRAM HAS BEEN DELETED PREFETCH FILES WILL REMAIN**
+
+### Disabling Prefetch
+
+Navigate to: `HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\PrefetchParameters` and enable the setting `EnablePrefetcher`
+
+- 0 = Disabled
+- 1 = Application launch prefetching enabled
+- 2 = Boot prefetching enabled
+- 3 = Application launch and boot enabled
+
+**3 by default, 0 for disabling**
+
