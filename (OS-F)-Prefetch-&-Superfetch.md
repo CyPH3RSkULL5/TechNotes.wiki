@@ -54,3 +54,6 @@ Navigate to: `HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Manag
 
 **3 by default, 0 for disabling**
 
+## Prefetch Hex Format
+
+![prefetch](https://user-images.githubusercontent.com/36571775/151851212-bb42d1b6-f500-44cd-91e7-047f6b67e729.PNG)
