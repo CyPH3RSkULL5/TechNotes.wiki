@@ -41,6 +41,9 @@ Prefetch file contains:
 
 **EVEN IF PROGRAM HAS BEEN DELETED PREFETCH FILES WILL REMAIN**
 
+Creation Time: First time run
+Modifiy time: Last time run
+
 You cant differentiate which user has run the program since prefetch files are created at a system level.
 
 ### Disabling Prefetch
@@ -57,3 +60,5 @@ Navigate to: `HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Manag
 ## Prefetch Hex Format
 
 ![prefetch](https://user-images.githubusercontent.com/36571775/151851212-bb42d1b6-f500-44cd-91e7-047f6b67e729.PNG)
+
+
