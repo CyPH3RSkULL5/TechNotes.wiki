@@ -93,3 +93,12 @@
 </ul>
 </details>
 
+<details>
+<summary>
+<a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/OS-Forensics-Homepage">OS Forensics</a>
+</summary>
+<ul>
+<li><a href="">Prefetch & Superfetch<a/></li>
+</ul>
+</details>
+
