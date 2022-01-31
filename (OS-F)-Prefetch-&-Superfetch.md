@@ -1,4 +1,4 @@
-## Tools
+## Tools + Commands
 
 [Zimmerman Tools](https://ericzimmerman.github.io/#!index.md)
 
