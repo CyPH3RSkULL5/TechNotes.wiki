@@ -36,7 +36,7 @@ Prefetch file contains:
 - Number of times application was run
 - Last time application was run
 - Media information for volumes accessed
-- Volume serial number
+- Volume serial number **Could be an External drive or USB!**
 - Volume creation date
 
 **EVEN IF PROGRAM HAS BEEN DELETED PREFETCH FILES WILL REMAIN**
