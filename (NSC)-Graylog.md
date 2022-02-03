@@ -4,6 +4,8 @@
 
 **If you want to use pwgen later on you need to Setup EPEL on your system with sudo yum install epel-release and install the package with sudo yum install pwgen.**
 
+***
+
 ## Mongo DB
 
 add this repo `/etc/yum.repos.d/mongodb-org.repo`
@@ -19,6 +21,8 @@ gpgkey=https://www.mongodb.org/static/pgp/server-4.2.asc
 
 After that, install the latest release of MongoDB with sudo yum install mongodb-org.
 
+***
+
 ### Start Service
 
 ```
@@ -26,6 +30,8 @@ sudo systemctl daemon-reload
 sudo systemctl enable mongod.service
 sudo systemctl start mongod.service
 ```
+
+***
 
 ## Elasticsearch
 
@@ -44,6 +50,8 @@ type=rpm-md
 
 `sudo yum install elasticsearch-oss.`
 
+***
+
 ### Configure Elasticsearch
 
 Modify the Elasticsearch configuration file `(/etc/elasticsearch/elasticsearch.yml)` and set the cluster name to `graylog` and uncomment `action.auto_create_index: false` to enable the action:
@@ -56,6 +64,8 @@ sudo systemctl enable elasticsearch.service
 sudo systemctl restart elasticsearch.service
 ```
 
+***
+
 ## Graylog
 
 `sudo rpm -Uvh https://packages.graylog2.org/repo/packages/graylog-4.2-repository_latest.rpm`
@@ -67,6 +77,8 @@ Read the instructions within the configurations file and edit as needed, located
 
 **MAKE SURE THE ABOVE PASSWORDS ARE SET**
 
+***
+
 ### Set Graylog ip
 
 To be able to connect to Graylog you should set http_bind_address to the public host name or a public IP address of the machine you can connect to.
@@ -77,11 +89,15 @@ sudo systemctl enable graylog-server.service
 sudo systemctl start graylog-server.service
 ```
 
+***
+
 # Configuring Agents to send logs to Graylog
 
 <img width="731" alt="newconf" src="https://user-images.githubusercontent.com/36571775/152285417-a1380033-eeaf-400f-9c1f-e4562ee25dd3.PNG">
 
 add ports
+
+***
 
 ## Viewing logs in Graylog
 
@@ -89,7 +105,10 @@ add ports
 
 1. Go to System -> Inputs
 2. Create new input
+3. Specify SyslogUDP
+4. Specify new port (514 old) new 1514. This is because anything lower that 1024 needs sudo
 
+***
 
 ### Resources
 
