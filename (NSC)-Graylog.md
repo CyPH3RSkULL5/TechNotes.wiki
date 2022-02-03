@@ -61,6 +61,22 @@ sudo systemctl restart elasticsearch.service
 `sudo rpm -Uvh https://packages.graylog2.org/repo/packages/graylog-4.2-repository_latest.rpm`
 `sudo yum install graylog-server graylog-enterprise-plugins graylog-integrations-plugins graylog-enterprise-integrations-plugins`
 
+## Graylog Configuration **SUPER IMPORTANT**
+
+Read the instructions within the configurations file and edit as needed, located at /etc/graylog/server/server.conf. Additionally add password_secret and root_password_sha2 as *these are mandatory and Graylog will not start without them.*
+
+**MAKE SURE THE ABOVE PASSWORDS ARE SET**
+
+### Set Graylog ip
+
+To be able to connect to Graylog you should set http_bind_address to the public host name or a public IP address of the machine you can connect to.
+
+```
+sudo systemctl daemon-reload
+sudo systemctl enable graylog-server.service
+sudo systemctl start graylog-server.service
+```
+
 ### Resources
 
 https://docs.graylog.org/docs/centos
