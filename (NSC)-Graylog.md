@@ -46,8 +46,20 @@ type=rpm-md
 
 ### Configure Elasticsearch
 
-Modify the Elasticsearch configuration file (/etc/elasticsearch/elasticsearch.yml) and set the cluster name to graylog and uncomment action.auto_create_index: false to enable the action:
+Modify the Elasticsearch configuration file `(/etc/elasticsearch/elasticsearch.yml)` and set the cluster name to `graylog` and uncomment `action.auto_create_index: false` to enable the action:
 
+**This might not be there so add it**
+
+```
+sudo systemctl daemon-reload
+sudo systemctl enable elasticsearch.service
+sudo systemctl restart elasticsearch.service
+```
+
+## Graylog
+
+`sudo rpm -Uvh https://packages.graylog2.org/repo/packages/graylog-4.2-repository_latest.rpm`
+`sudo yum install graylog-server graylog-enterprise-plugins graylog-integrations-plugins graylog-enterprise-integrations-plugins`
 
 ### Resources
 
