@@ -77,8 +77,24 @@ sudo systemctl enable graylog-server.service
 sudo systemctl start graylog-server.service
 ```
 
+# Configuring Agents to send logs to Graylog
+
+<img width="731" alt="newconf" src="https://user-images.githubusercontent.com/36571775/152285417-a1380033-eeaf-400f-9c1f-e4562ee25dd3.PNG">
+
+add ports
+
+## Viewing logs in Graylog
+
+[reference](https://www.graylog.org/post/how-to-use-graylog-as-a-syslog-server)
+
+1. Go to System -> Inputs
+2. Create new input
+
+
 ### Resources
 
 https://docs.graylog.org/docs/centos
+
+https://snapcraft.io/install/pwgen-tyhicks/centos
 
 
