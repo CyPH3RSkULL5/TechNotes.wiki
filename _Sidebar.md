@@ -81,6 +81,7 @@
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Routing-&-DMZ">Routing and DMZ<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Vyos-Documentation">Vyos Documentation<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-SysLog-Setup-and-Configuration">Syslog Setup and Config<a/></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Graylog">Graylog<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Standardizing-Log-Times">Standardizing Logging<a/></li>
 </ul>
 </details>
@@ -102,4 +103,3 @@
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(OS-F)-Prefetch-&-Superfetch">Prefetch & Superfetch<a/></li>
 </ul>
 </details>
-
