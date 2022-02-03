@@ -110,6 +110,12 @@ add ports
 
 ***
 
+## Reflections
+
+In this lab there were a lot of difficulties. The biggest included Graylog not starting and logs not showing up. The first problem was due to instructional oversight when setting the config. It is mandatory to set a password and sha password for graylog to start. I also installed the wrong version of java. The other issue, logs not showing, ended up being a typo. Other than that, everything else went smoothly. Going slow, following instructions, and giving myself enough time to do the lab most time prevents these errors.
+
+***
+
 ### Resources
 
 https://docs.graylog.org/docs/centos
