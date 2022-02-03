@@ -6,6 +6,16 @@ Quick Tool Download: [PECmd](https://f001.backblazeb2.com/file/EricZimmermanTool
 
 [Timeline Viewer add on for CSVs](https://f001.backblazeb2.com/file/EricZimmermanTools/net6/TimelineExplorer.zip)
 
+### Commands
+
+**PECmd**
+
+// Prefetch Location : C:\Windows\Prefetch
+
+`-f ` File to Process (this or -d is required)
+`-d ` Directory to Process
+`--csv / json / html` Output file
+
 ***
 
 ## Basics
