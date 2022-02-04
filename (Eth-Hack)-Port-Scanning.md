@@ -1,4 +1,9 @@
 # Code
+
+File can be found here:
+
+https://github.com/CyPH3RSkULL5/TechNotes/tree/master/Eth%20Hack
+
 ```
 #!/bin/bash
 
@@ -67,3 +72,20 @@ done
 ## Did this by myself so only some features are included.
 
 ```
+
+## Common Nmap Commands
+
+| Example | Description |
+| ----------- | ----------- |
+| nmap 192.168.1.1 | Scan a single IP |
+
+| nmap 192.168.1.1 192.168.2.1 | Scan specific IPs |
+
+| nmap 192.168.1.1-254 | Scan a range |
+
+| nmap scanme.nmap.org | Scan a domain |
+
+| nmap 192.168.1.0/24 | Scan using CIDR notation |
+
+## Reflections
+
