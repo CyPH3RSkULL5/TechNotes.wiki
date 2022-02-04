@@ -98,3 +98,4 @@ done
 
 ## Reflections
 
+This lab didn't pose any issue, but I learned a lot more about bash scripting. I used a combination of for loops and if statements to implement flags and error checking into my program. This was super helpful as creating tools in the future will need to use flags and being able to quickly implement them will be helpful.
