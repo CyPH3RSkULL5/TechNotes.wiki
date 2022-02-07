@@ -6,6 +6,8 @@ Quick Tool Download: [PECmd](https://f001.backblazeb2.com/file/EricZimmermanTool
 
 [Timeline Viewer add on for CSVs](https://f001.backblazeb2.com/file/EricZimmermanTools/net6/TimelineExplorer.zip)
 
+[PECmd Command View](https://www.nirsoft.net/utils/win_prefetch_view.html)
+
 ### Commands
 
 **PECmd**
