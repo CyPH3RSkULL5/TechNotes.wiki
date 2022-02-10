@@ -1,3 +1,10 @@
+### Tools and Commands
+
+[LECmd Direct Download](https://f001.backblazeb2.com/file/EricZimmermanTools/LECmd.zip)
+
+[LNKanalyzer (Mark Woan)]()
+
+
 ## LNK Files Overview
 
 A file shortcut in Microsoft Windows is a small file containing a target URI (Uniform Resource Identifier) or GUID (Globally Unique Identifier) to an object, or the name of the target program file that the shortcut represents.
