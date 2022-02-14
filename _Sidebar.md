@@ -102,5 +102,6 @@
 </summary>
 <ul>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(OS-F)-Prefetch-&-Superfetch">Prefetch & Superfetch<a/></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(OS-F)-LNK-Files">LNK Files<a/></li>
 </ul>
 </details>
