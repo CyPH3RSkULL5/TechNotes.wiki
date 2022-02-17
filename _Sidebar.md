@@ -94,6 +94,7 @@
 </summary>
 <ul>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-Passive-Recon">Passive Recon<a/></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-First-Exploitation">First Exploitation<a/></li>
 </ul>
 </details>
 
