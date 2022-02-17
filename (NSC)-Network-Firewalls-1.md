@@ -1,3 +1,19 @@
+## Setting up RIP
+
+`set protocols rip interface <interface>`
+
+`set protocols rip network <network/prefix>`
+
+**For testing**
+
+Use python
+
+`python3 -m http.server`
+
+### Add rule so management system can access WAN
+
+rip needs to talk to the firewalls
+
 ## Updating VyOS
 
 `add system image <url to iso>`
