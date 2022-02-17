@@ -14,9 +14,13 @@ Similar to other Most recently used or frequently used artifacts.
 
 - Jump lists are the thing at the bottom when you drag up
 
+***
+
 ### Jump List Item Types
 
 ![chrome_QzCO113yD9](https://user-images.githubusercontent.com/36571775/154544641-001c13cf-1eb4-47e3-8f2b-723e300bb70e.png)
+
+***
 
 ## Jump List database Locations
 
@@ -27,4 +31,26 @@ Under these two directories
 - `AutomaticDestinations\[AppID].automaticDestinations-ms`
 
 - `CustomDestinations\[AppID].customDestinations-ms`
+
+***
+
+### Jump Lisit AppID
+
+AppID is based on the process name or can be specified by the application
+- Different command arguments for the same application may result in different AppIDs
+
+*Applications can have more than one AppID
+
+***
+
+AppIDs are same across systems
+- AppID can be used to identify the application owning a destination file
+
+Permits the investigator to selectively investigate destination files
+
+***
+
+### Common AppIDs
+
+![chrome_5vUFtgPyMO](https://user-images.githubusercontent.com/36571775/154545449-c8007677-4f09-4f6c-aead-1b158ef85720.png)
 
