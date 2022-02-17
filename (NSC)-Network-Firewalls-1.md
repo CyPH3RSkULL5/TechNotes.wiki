@@ -21,5 +21,20 @@
 
 `set zone-policy zone <zone name> from <other zone name> firewall name WAN-to-DMZ` /// This is opposite of the name so DMZ from WAN
 
+### You can grep for results using `tail /var/log/messages | grep WAN`
 
+## Allowing Traffic
 
+`set firewall name <name> rule <10 or other #> action accept`
+
+`set firewall name <name> rule <10 or other #> destination address <ip address for box you want access too>` 
+
+`set firewall name <name> rule <10 or other #> destination port <80/whatevrr port>`
+
+`set firewall name <name> rule <10 or other #> protocol <tcp / udp>`
+
+`set firewall name <name> rule <10 or other #> description "put desc here"`
+
+### Allowing Connections back
+
+``
