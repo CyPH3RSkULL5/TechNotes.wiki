@@ -84,6 +84,7 @@
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Graylog">Graylog<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Standardizing-Log-Times">Standardizing Logging<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-DNS-Enumeration">DNS-Enumeratoin<a/></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Network-Firewalls-1">Network Firewalls 1<a/></li>
 </ul>
 </details>
 
@@ -93,7 +94,6 @@
 </summary>
 <ul>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-Passive-Recon">Passive Recon<a/></li>
-<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Network-Firewalls-1">Network Firewalls 1<a/></li>
 </ul>
 </details>
 
