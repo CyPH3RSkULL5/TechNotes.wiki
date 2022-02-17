@@ -58,3 +58,7 @@ You can grep for traffic results using. This will give you the errors being thro
 ### Allowing Connections back
 
 `set firewall name <name> rule <rule # most likely 1> state established enabled` // This gets set on the first connection.
+
+### Reflection
+
+During This lab we moved around and reconfigured a lot of different systems. One thing I had a bit of an issue with is the state established enabled. I ended up flipping the way you are supposed to set this up. Other than that I had little no trouble with this lab. 
