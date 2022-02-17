@@ -37,4 +37,4 @@
 
 ### Allowing Connections back
 
-``
+`set firewall name <name> rule <rule # most likely 1> state established enabled` // This gets set on the first connection.
