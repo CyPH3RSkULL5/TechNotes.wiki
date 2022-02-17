@@ -93,6 +93,7 @@
 </summary>
 <ul>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-Passive-Recon">Passive Recon<a/></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Network-Firewalls-1">Network Firewalls 1<a/></li>
 </ul>
 </details>
 
@@ -105,3 +106,4 @@
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(OS-F)-LNK-Files">LNK Files<a/></li>
 </ul>
 </details>
+
