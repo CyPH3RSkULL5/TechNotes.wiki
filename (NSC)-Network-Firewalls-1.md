@@ -21,7 +21,11 @@
 
 `set zone-policy zone <zone name> from <other zone name> firewall name WAN-to-DMZ` /// This is opposite of the name so DMZ from WAN
 
-### You can grep for results using `tail /var/log/messages | grep WAN`
+### Debugging firewalls
+
+You can grep for traffic results using. This will give you the errors being thrown.
+
+`tail /var/log/messages | grep WAN`
 
 ## Allowing Traffic
 
