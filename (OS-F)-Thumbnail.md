@@ -14,11 +14,15 @@ This file is not technically closed use the following command to close and repai
 
 `esentutl.exe /p <file>` "esentutl.exe /p Windows.edb"
 
+***
+
 ## What is a Thumbnail cache
 
 - Feature implemented in Windows to cache thumbnail images of files for Windows Explorer view.
 - These images are stored in a centralized Thumbnail Cache file.
 - The Thumbnails are created for different types of files, including PNG, JPEG, BMP, GIF, DOCX, PDF, TIFF, AVI, PPTX,  HTML, and MP4.
+
+***
 
 ### Types of caches that can be  created
 
@@ -27,6 +31,8 @@ Windows allows for different sized thumbnail images to be stored for each file. 
 In Windows 10, the smallest size is 16 pixels and the largest 2560 pixels.
 
 For each size a cache file exists, e.g., a cache file for thumbnail images of size 256x256 is stored as `thumbcache_256.db`
+
+***
 
 ### Thumb records
 
@@ -38,6 +44,8 @@ The index file has records of each, containing pointers to the locations of the 
 
 Path `C:\ Users\IEUser\Appdata\Local\Microsoft\Windows\Explorer\thumbcache_* `
 
+***
+
 ## Windows XP
 
 Has hidden files containing thumbnails that are created automatically in any folder when an image or multimedia file is present.
@@ -45,6 +53,8 @@ Has hidden files containing thumbnails that are created automatically in any fol
 Once they are generated they are never deleted. The thumbnails are never cleared/cleaned.
 
 XP has its thumbnail dbs in a `thumbds.db` database
+
+***
 
 ## Windows 7
 
@@ -55,6 +65,8 @@ thumbcache files
 - only a computed hash is available
    - can be matched up with hash available in windows search database to find corresponding files.
 
+***
+
 ## Windows 8
 
 They returned to the XP behavior. Thumbs.db is dropped into folde whenever it is browsed/opened
@@ -64,6 +76,8 @@ The files are never cleared!
 ### File Format of Thumbs.db
 
 ![chrome_k7vH2JbOFa](https://user-images.githubusercontent.com/36571775/155008499-ce12a356-b466-4e19-a0f1-4fb7bf1ed584.png)
+
+***
 
 ## Forensic Value
 
