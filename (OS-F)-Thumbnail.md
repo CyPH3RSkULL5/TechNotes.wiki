@@ -1,5 +1,8 @@
 ### Tools and Commands
 
+[Vinetto (xp)](https://sourceforge.net/projects/vinetto/files/latest/download)
+
+[]
 
 ## What is a Thumbnail cache
 
@@ -25,3 +28,21 @@ The index file has records of each, containing pointers to the locations of the 
 
 Path `C:\ Users\IEUser\Appdata\Local\Microsoft\Windows\Explorer\thumbcache_* `
 
+## Windows XP
+
+Has hidden files containing thumbnails that are created automatically in any folder when an image or multimedia file is present.
+
+Once they are generated they are never deleted. The thumbnails are never cleared/cleaned.
+
+XP has its thumbnail dbs in a `thumbds.db` database
+
+## Windows 7
+
+in windows 7 the thumb cache is not really releveant as it does get deleted. the thumbs.db database is not created in folders except in network folders.
+
+thumbcache files
+- original file name or path is not available
+- only a computed hash is available
+   - can be matched up with hash available in windows search database to find corresponding files.
+
+## Windows 8
