@@ -2,7 +2,7 @@
 
 [Vinetto (xp)](https://sourceforge.net/projects/vinetto/files/latest/download)
 
-[]
+[Thumb Cache Viewer](https://github.com/thumbcacheviewer/thumbcacheviewer/releases/download/v1.0.3.7/thumbcache_viewer_64.zip)
 
 ## What is a Thumbnail cache
 
@@ -46,3 +46,20 @@ thumbcache files
    - can be matched up with hash available in windows search database to find corresponding files.
 
 ## Windows 8
+
+They returned to the XP behavior. Thumbs.db is dropped into folde whenever it is browsed/opened
+
+The files are never cleared!
+
+### File Format of Thumbs.db
+
+![chrome_k7vH2JbOFa](https://user-images.githubusercontent.com/36571775/155008499-ce12a356-b466-4e19-a0f1-4fb7bf1ed584.png)
+
+## Forensic Value
+
+Proves that a specific file was stored on a Windows systems 
+Even if the file was deleted, its thumbnail remains in the cached file
+
+Analysis of the ThumbCache file yields information such as the metadata of the original file, its cache ID, header checksum, data offset, data type, and data size. 
+
+The metadata can give investigators critical information like when the file was created, its location on the file system, when it was last accessed, when it was last modified and much more
