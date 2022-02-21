@@ -1,8 +1,18 @@
 ### Tools and Commands
 
+[Thumb Cache Viewer](https://github.com/thumbcacheviewer/thumbcacheviewer/releases/download/v1.0.3.7/thumbcache_viewer_64.zip)
+
+1. Export thumbcache files with autopsy. 2. Open with Thumbcache View (GUI based) 3. You can use the hash in windows.edb to search for the rest of the meta data.
+
 [Vinetto (xp)](https://sourceforge.net/projects/vinetto/files/latest/download)
 
-[Thumb Cache Viewer](https://github.com/thumbcacheviewer/thumbcacheviewer/releases/download/v1.0.3.7/thumbcache_viewer_64.zip)
+Windows.edb
+
+`C:\ProgramData\Microsoft\Search\Data\Applications\Windows\Windows.edb`
+
+This file is not technically closed use the following command to close and repair it.
+
+`esentutl.exe /p <file>` "esentutl.exe /p Windows.edb"
 
 ## What is a Thumbnail cache
 
