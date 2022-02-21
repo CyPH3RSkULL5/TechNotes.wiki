@@ -20,7 +20,7 @@ Next, you want to restart the syslog service since you updated the config.
 
 to check that the change worked use the following method.
 
-```
+```bash
 logger -t test whattimeisit
 sudo cat /var/log/syslog | grep whattimeisit
 ```
