@@ -79,12 +79,29 @@
 </summary>
 <ul>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Routing-&-DMZ">Routing and DMZ<a/></li>
+
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Vyos-Documentation">Vyos Documentation<a/></li>
+
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-SysLog-Setup-and-Configuration">Syslog Setup and Config<a/></li>
+
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Graylog">Graylog<a/></li>
+
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Standardizing-Log-Times">Standardizing Logging<a/></li>
-<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-DNS-Enumeration">DNS-Enumeratoin<a/></li>
+
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Segmentation">Segmentation<a/></li>
+
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Standardizing-Log-Times"><a/>Standardizing Log Times</li>
+
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Syslog-Organization-on-Log01"><a/>Syslog Organization</li>
+
+
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Network-Firewalls-1">Network Firewalls 1<a/></li>
+
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Logging-Firewall-Traffic">Logging Firewall Traffic<a/></li>
+
+
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Logging-Firewall-Traffic---Windows-Logging">Logging Firewall Traffic + Windows Logging<a/></li>
+
 </ul>
 </details>
 
@@ -107,7 +124,6 @@
 <a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/OS-Forensics-Homepage">OS Forensics</a>
 </summary>
 <ul>
-
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(OS-F)-Prefetch-&-Superfetch">Prefetch & Superfetch<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(OS-F)-LNK-Files">LNK Files<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(OS-F)-Thumbnail">Thumbcache<a/></li>
