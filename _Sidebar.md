@@ -93,8 +93,11 @@
 <a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/Ethical-Hacking-Landing-Page">Ethical Hacking + Pentesting</a>
 </summary>
 <ul>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-Port-Scanning">Port Scanning<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-Passive-Recon">Passive Recon<a/></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-Host-Discovery">Host Discovery<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-First-Exploitation">First Exploitation<a/></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-DNS-Enumeration">DNS Enumeration<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-Password-Gussing">Password Guessing<a/></li>
 </ul>
 </details>
