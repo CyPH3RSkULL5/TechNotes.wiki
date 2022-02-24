@@ -20,3 +20,10 @@ sudo systemctl restart rsyslog
 
 **Add RDP firewall rules**
 
+**Add SSH to firewall rules**
+
+### NTP
+
+If you have NTP packets that are getting denied you need to add firewall rules for the DMZ to WAN.
+
+you can test with the command `sudo chronyc sources`
