@@ -1,3 +1,6 @@
+# Net Map
+<img width="361" alt="netmap" src="https://user-images.githubusercontent.com/36571775/155541858-60217ead-54d3-46a9-a9f6-7aecea9e98a6.PNG">
+
 ##fw 01 logging
 
 ```Bash
@@ -12,5 +15,8 @@ add set system host port 1514
 exit
 
 sudo systemctl restart rsyslog
+
 ```
+
+**Add RDP firewall rules**
 
