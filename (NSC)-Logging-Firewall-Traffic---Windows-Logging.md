@@ -75,3 +75,4 @@ winlogbeat:
 
 ## Reflection
 
+This lab went very smoothly except for the NTP section. My firewalls and graylog had none of the packets. Because of this I rebuilt all my firewalls twice. Somehow without setting up the firewall rule my NTP traffic still makes it way though. For lab 5.2, the location of some of the menus through me for a loop due to the legacy collector option versus a hidden menu under sidecar. Surprisingly enough, DNS worked flawlessly first try.
