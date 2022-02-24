@@ -107,8 +107,11 @@
 <a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/OS-Forensics-Homepage">OS Forensics</a>
 </summary>
 <ul>
+
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(OS-F)-Prefetch-&-Superfetch">Prefetch & Superfetch<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(OS-F)-LNK-Files">LNK Files<a/></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(OS-F)-Thumbnail">Thumbcache<a/></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(OS-F)-Jumplists">JumpLists<a/></li>
 </ul>
 </details>
 
