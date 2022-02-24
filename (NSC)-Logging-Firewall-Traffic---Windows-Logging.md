@@ -27,3 +27,6 @@ sudo systemctl restart rsyslog
 If you have NTP packets that are getting denied you need to add firewall rules for the DMZ to WAN.
 
 you can test with the command `sudo chronyc sources`
+
+## Windows Logging
+
