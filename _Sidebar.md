@@ -90,9 +90,9 @@
 
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Segmentation">Segmentation<a/></li>
 
-<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Standardizing-Log-Times"><a/>Standardizing Log Times</li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Standardizing-Log-Times">Standardizing Log Times<a/></li>
 
-<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Syslog-Organization-on-Log01"><a/>Syslog Organization</li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Syslog-Organization-on-Log01">Syslog Organization<a/></li>
 
 
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(NSC)-Network-Firewalls-1">Network Firewalls 1<a/></li>
