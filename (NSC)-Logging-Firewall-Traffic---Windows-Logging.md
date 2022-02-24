@@ -30,3 +30,4 @@ you can test with the command `sudo chronyc sources`
 
 ## Windows Logging
 
+1. Setup AD [AD + DNS](https://github.com/CyPH3RSkULL5/TechNotes/wiki/LAB-2-AD---DNS)
