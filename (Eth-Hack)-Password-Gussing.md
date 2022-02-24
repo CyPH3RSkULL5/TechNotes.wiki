@@ -51,3 +51,7 @@ HTTP: `hydra -l pippin -P pippin.mangled.txt -s 80 -f 10.0.5.21 http-get /secret
 SSH: `sudo hydra -l fist.last -P <pwlist> -s 22 -f <ip> ssh`
 
 ![image](https://user-images.githubusercontent.com/36571775/155588224-68fb7407-c258-46b6-b05c-31b97de34ec5.png)
+
+## Reflection
+
+This lab was super fun! There were not to many issues other than just making sure you have enough time to crack the passwords. Keeping your rsmangler lists small will help with this. In addition, I did run into an issue with rsmangler filling up my disk space on my box and had to reset so be very careful when making wordlists. I look forward too attempting this more on further boxes. When considering my passwords I realize that I use a very predictable scheme for many of my accounts. For anything important I use LastPass and max out most of the settings so I just have jumbled messes. However, for things that are not important id image a password list would be able to crack and i should change them.
