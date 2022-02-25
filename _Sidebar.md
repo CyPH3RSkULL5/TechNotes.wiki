@@ -116,6 +116,7 @@
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-First-Exploitation">First Exploitation<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-DNS-Enumeration">DNS Enumeration<a/></li>
 <li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-Password-Gussing">Password Guessing<a/></li>
+<li><a href="https://github.com/CyPH3RSkULL5/TechNotes/wiki/(Eth-Hack)-Breaking-into-Kali">Breaking Into Kali<a/></li>
 </ul>
 </details>
 
